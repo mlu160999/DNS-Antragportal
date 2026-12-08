@@ -1,0 +1,366 @@
+{
+  "integratedAt": "2026-12-08T13:20:23.553402",
+  "testDates": "Neue Screenshots enthalten teilweise 8.12.2026; ältere Screenshots stammen aus vorangegangenen Tests. Integrationsdatum ist nicht automatisch Ausführungsdatum.",
+  "method": "Manuelle Ausführung durch Madalina; Sichtprüfung und Dokumentintegration durch KI-Assistenten. Keine neuen Anwendungstests ausgeführt.",
+  "evidence": [
+    {
+      "id": "E01",
+      "source": "image_5ff86b.png",
+      "file": "docs/nachweise/w3c-index-final.png",
+      "criterion": "G1.1",
+      "title": "W3C-Validator",
+      "caption": "index.html: keine Fehler oder Warnungen; boot.js?v=3 ist im angezeigten Quelltext sichtbar. Frühere Aufnahme von Madalina, jetzt in die Abgabe integriert.",
+      "sha256": "4b6298c0670b0b98ca876f862fdf5a5b9b510b6951194fa1be22426cdc4222ad",
+      "dimensions": [
+        1401,
+        921
+      ]
+    },
+    {
+      "id": "E02",
+      "source": "image_994c51.png",
+      "file": "docs/nachweise/navigation-375-madalina.png",
+      "criterion": "G3.4",
+      "title": "Navigation bei 375 px",
+      "caption": "Die Aufnahme zeigt 375 px und die drei Navigationslinks. Madalina bestätigt zusätzlich, alle drei Links bei dieser Breite benutzt zu haben. Das Bild allein belegt keine Klickfolge.",
+      "sha256": "b237a25f1a03cf7e4c13987d1c93c2d07276af67689f2e98c521cc99bfa3fe51",
+      "dimensions": [
+        1704,
+        1407
+      ]
+    },
+    {
+      "id": "E03",
+      "source": "image_5b0699.png",
+      "file": "docs/nachweise/console-prozessdurchlauf.png",
+      "criterion": "G4.1 / U2.4",
+      "title": "Vollständiger Prozess und Console",
+      "caption": "test537.example.com: Entwurf, Eingereicht, In Prüfung, Genehmigt mit Person/Rolle/Zeitpunkt. Keep log aktiv; keine roten Fehler sichtbar. Madalina bestätigt den vollständigen Durchlauf ohne Konsolenfehler. HTTP-Adresse sichtbar.",
+      "sha256": "51c42e85d4d5d35e4d2a05dc5023d82473ee5ac9c57fbd9dcc07d10fab3e2c59",
+      "dimensions": [
+        2533,
+        1446
+      ]
+    },
+    {
+      "id": "E04",
+      "source": "image_9badf9.png",
+      "file": "docs/nachweise/lighthouse-accessibility.png",
+      "criterion": "G5.1",
+      "title": "Lighthouse Accessibility",
+      "caption": "Accessibility 100/100 auf der lokalen Startseite. Incognito sichtbar. Diese Aufnahme belegt nicht Persistenz und wird nicht als G4.1-Konsole verwendet; im Toolbar sind Fehler-/Warnzähler sichtbar.",
+      "sha256": "2466408136df68a42c46eab4a92cda93b27495501c45d2f8e1078d29347cb15b",
+      "dimensions": [
+        2553,
+        1522
+      ]
+    },
+    {
+      "id": "E05",
+      "source": "image_148a8a.png",
+      "file": "docs/nachweise/dns-lookup-erfolg.png",
+      "criterion": "U3.5",
+      "title": "DNS Lookup erfolgreich",
+      "caption": "google.com, Typ A: Abfrage abgeschlossen, sechs Antwortrecords; 375 px. Dies ist ein reales früheres Ergebnis, keine neu ausgeführte Abfrage.",
+      "sha256": "356be8f3810560179b39ba169856ea7dc7d3e6d044a348f258382adf0c8bf229",
+      "dimensions": [
+        1284,
+        1308
+      ]
+    },
+    {
+      "id": "E06",
+      "source": "image_c30ba3.png",
+      "file": "docs/nachweise/u2-eingereicht-keine-direktfreigabe.png",
+      "criterion": "U2.2",
+      "title": "Keine direkte Freigabe",
+      "caption": "dienst7.example.org, Eigentümer Ben, Eingereicht mit zwei Verlaufseinträgen. Keine Entscheidungsaktion sichtbar. Die aktuell gewählte Person ist im Ausschnitt nicht sichtbar; allein damit ist die Sperre für Sam nicht bewiesen. Manueller Bericht: direkter Sprung zu Genehmigt nicht möglich.",
+      "sha256": "9131d287a8e3bdaceaafbff00caaad3e838c050343a4624a0d03dd899ce82413",
+      "dimensions": [
+        439,
+        376
+      ]
+    },
+    {
+      "id": "E07",
+      "source": "image_42203d.png",
+      "file": "docs/nachweise/u2-genehmigt-keine-wiedereroeffnung.png",
+      "criterion": "U2.2 / U2.4",
+      "title": "Abschliessender Status",
+      "caption": "dienst9.example.org, demo-9, Genehmigt, vier Verlaufseinträge und keine Wiedereröffnungsaktion. Die Einträge sind ausdrücklich Demoereignisse, kein Beweis eines neu durchgeführten Prozesses. Madalina bestätigt, dass Wiedereröffnung nicht möglich war.",
+      "sha256": "da0477dd81071b1ef4a6dbc65031d63cf6fcc238027a0d47cda03f485f2326d4",
+      "dimensions": [
+        739,
+        700
+      ]
+    },
+    {
+      "id": "E08",
+      "source": "image_953639.png",
+      "file": "docs/nachweise/u2-status-und-verlauf.png",
+      "criterion": "U2.5",
+      "title": "Status und Verlauf",
+      "caption": "Zwei verschiedene IDs mit demselben DNS-Namen dienst10.example.org: ein neuer eingereichter Antrag und demo-10 im Status Abgelehnt. Gleicher Name bedeutet nicht doppelte ID. Status und Verlauf sind sichtbar. Madalina bestätigt ausdrücklich: Aufnahme nach Reload, Daten blieben korrekt.",
+      "sha256": "fe319a1a173a5b538023d88cbd3733ee2dbee1b5de26b55410eca23400da83ad",
+      "dimensions": [
+        579,
+        810
+      ]
+    },
+    {
+      "id": "E09",
+      "source": "image_365394.png",
+      "file": "docs/nachweise/u3-loeschbestaetigung.png",
+      "criterion": "U3.2",
+      "title": "Bearbeitung und Löschdialog",
+      "caption": "Bestätigungsdialog zum endgültigen Löschen eines eigenen Entwurfs, darunter demo-6 mit geänderter Begründung. Madalina bestätigt: Bearbeitung gespeichert ohne Duplikat; nach OK wird gelöscht. Abbrechen ist zusätzlich durch Madalinas manuellen Bericht bestätigt; Reload nach Löschung ist durch dieses Bild nicht belegt.",
+      "sha256": "fdd425bd84b4c082b1bb4cc6149ebfb6d426ba3b0c48cc5578bf812341db7901",
+      "dimensions": [
+        811,
+        775
+      ]
+    },
+    {
+      "id": "E10",
+      "source": "image_a98e02.png",
+      "file": "docs/nachweise/u3-kombinierte-filter.png",
+      "criterion": "U3.3",
+      "title": "Kombinierte Filter",
+      "caption": "In Prüfung UND Änderung liefern zwei passende Anträge: dienst8 und dienst2. Neueste zuerst ist ausgewählt; vollständig vergleichbare Datumsangaben beider Karten sind im Ausschnitt nicht vorhanden. Sam als ausgewählte Rolle wird von Madalina berichtet.",
+      "sha256": "88216a5f1750a81a6995a1bba3e69e511e6706340a68a33cd28a420aba4046d0",
+      "dimensions": [
+        495,
+        867
+      ]
+    },
+    {
+      "id": "E11",
+      "source": "image_236c07.png",
+      "file": "docs/nachweise/u3-anzeigezahl-nach-bearbeitung.png",
+      "criterion": "U3.2 / U3.4",
+      "title": "Anzahl nach Bearbeitung",
+      "caption": "Angezeigte Anträge: 6; Offene sichtbare Anträge (ohne Listenfilter): 4. dienst23 ist ein Entwurf. Die unveränderte Listenanzahl nach Feldbearbeitung stützt den Bericht über kein Duplikat, prüft aber nicht die Richtigkeit der offenen Statistik.",
+      "sha256": "eacca56b82fd1b5020b60f4a28142222b6d78382dde0cd86938092952148de07",
+      "dimensions": [
+        460,
+        769
+      ]
+    },
+    {
+      "id": "E12",
+      "source": "image_9c972b.png",
+      "file": "docs/nachweise/u4-validierung-neuanlage.png",
+      "criterion": "U4.1 / U4.2",
+      "title": "Ungültige Neuanlage",
+      "caption": "IPv4 164.23.789.3 und Begründung test werden mit Meldungen direkt am Feld abgewiesen. Madalina bestätigt, dass ungültige Angaben nicht gespeichert werden.",
+      "sha256": "55c1a56fef343f943b9387e3a90e723feab7d1022b3194b84bc734445187766f",
+      "dimensions": [
+        444,
+        666
+      ]
+    },
+    {
+      "id": "E13",
+      "source": "image_b91a00.png",
+      "file": "docs/nachweise/u4-validierung-aenderung.png",
+      "criterion": "U4.1 / U4.2",
+      "title": "Ungültige Änderung",
+      "caption": "Bisheriger und gewünschter Wert sind beide 10.20.30.2. Feldmeldung fordert unterschiedliche Werte; Begründung test ist zu kurz. Bereits vorhandene Karte rechts gehört zu einer vorherigen gültigen Neuanlage und belegt kein Speichern des ungültigen Formulars.",
+      "sha256": "f83c140b898a88bbbc0684a70dc51503072a76e37bdb2d2a187e88e9205994f5",
+      "dimensions": [
+        784,
+        796
+      ]
+    },
+    {
+      "id": "E14",
+      "source": "image_e94b4f.png",
+      "file": "docs/nachweise/u4-leerzustand-filter.png",
+      "criterion": "U4.4",
+      "title": "Leerer Filtertreffer",
+      "caption": "Anna, Entwurf UND Änderung: Angezeigte Anträge 0 mit verständlichem Hinweis. Die offene Statistik steht unabhängig davon auf 6. Keine Aussage über einen komplett leeren lokalen Speicher.",
+      "sha256": "1a9ce043fdaa8a536530fa11671b5e842023081caaf408fa14e0f972c8275780",
+      "dimensions": [
+        897,
+        642
+      ]
+    },
+    {
+      "id": "E15",
+      "source": "image_0d3562.png",
+      "file": "docs/nachweise/u4-dns-offline.png",
+      "criterion": "U3.5 / U4.5",
+      "title": "DNS-Zugriff ohne Netz",
+      "caption": "Madalina hat die Internetverbindung deaktiviert und google.com abgefragt. Sichtbar: DNS-Dienst nicht erreichbar. Internetverbindung prüfen. Ergebnis-UI und Abfragebutton bleiben vorhanden. Online-Wiederholung und andere Fehlerarten wurden damit nicht nachgewiesen.",
+      "sha256": "18ad551ca9ec38465df0a520af9168872b95dfd5ee0ba3bec21e92343fd06e9f",
+      "dimensions": [
+        789,
+        430
+      ]
+    },
+    {
+      "id": "E16",
+      "source": "image_5bc976.png",
+      "file": "docs/nachweise/u3-offene-statistik-abgleich.png",
+      "criterion": "U3.4",
+      "title": "Offene Anträge – manueller Zahlenvergleich",
+      "caption": "Madalina hat fünf sichtbare Anträge in Eingereicht oder In Prüfung gezählt. Die Anwendung zeigt Offene sichtbare Anträge (ohne Listenfilter): 5 und Angezeigte Anträge: 10. Der Zahlenvergleich stimmt für den geprüften Datenstand. Die Personenauswahl ist im Ausschnitt nicht sichtbar. Zusätzliche US-08-Prüfungen nach Entscheidung und Filterwechsel werden damit nicht als ausgeführt behauptet.",
+      "sha256": "aba70bab3409e586c69f7ab2e7e261911144a056091ae2ed40ef32696d79be54",
+      "dimensions": [
+        525,
+        363
+      ]
+    },
+    {
+      "id": "E17",
+      "source": "image_bf49e5.png",
+      "file": "docs/nachweise/u3-dns-ladezustand.png",
+      "criterion": "U3.5 / US-07",
+      "title": "DNS-Ladezustand",
+      "caption": "google.com, Typ A: DNS-Abfrage läuft … ist sichtbar. Der Button DNS abfragen ist visuell deaktiviert. Zusammen mit E05 (Erfolg) und E15 (Netzfehler) ist die Darstellung aller drei Zustände belegt.",
+      "sha256": "1eae73e07f91c7908a2edf4347b4112e44e6702b35f70429f070eeb4d322535b",
+      "dimensions": [
+        343,
+        355
+      ]
+    },
+    {
+      "id": "E18",
+      "source": "image_1ec8cd.png",
+      "file": "docs/nachweise/us08-statistik-nach-ablehnung.png",
+      "criterion": "U3.4 / US-08",
+      "title": "Statistik nach Ablehnung",
+      "caption": "Madalina berichtet, einen offenen Antrag abgelehnt zu haben. Danach zeigt die Aufnahme vier offene sichtbare Anträge; beim vorherigen Zahlenvergleich E16 waren es fünf. Der Statusfilter steht auf In Prüfung. Die zusätzliche Unabhängigkeit bei reinem Filterwechsel wird nicht allein aus verschiedenen Datenständen abgeleitet.",
+      "sha256": "088bc7817e45f2ead826d66f3fb8769c137326e0afb0a70b5f60e4ad5ff65105",
+      "dimensions": [
+        378,
+        225
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "criterion": "G1.1",
+      "status": "Bestanden",
+      "evidence": "E01",
+      "assessment": "W3C-Prüfung des endgültig gezeigten index.html ohne Fehler."
+    },
+    {
+      "criterion": "G3.4",
+      "status": "Bestanden, manuell",
+      "evidence": "E02",
+      "assessment": "Alle drei Links bei 375 px von Madalina benutzt; Screenshot und ausdrückliche Bestätigung."
+    },
+    {
+      "criterion": "G4.1",
+      "status": "Bestanden, manuell",
+      "evidence": "E03",
+      "assessment": "Vollständiger Ablauf bis Genehmigt ohne eigene Konsolenfehler laut Testbericht; Endansicht mit Console."
+    },
+    {
+      "criterion": "G5.1",
+      "status": "Bestanden",
+      "evidence": "E04",
+      "assessment": "Accessibility 100/100. Kein neuer Lighthouse-Lauf durch den Assistenten."
+    },
+    {
+      "criterion": "G5.2",
+      "status": "Bestanden, manuell",
+      "evidence": "Testbestätigung",
+      "assessment": "Erfassen, Speichern, Einreichen, Wechsel zu Sam, Prüfung starten und Entscheidung vollständig ohne Maus; von Madalina bestätigt. Keine separate Tastatur-Aufzeichnung vorhanden."
+    },
+    {
+      "criterion": "U2.2",
+      "status": "Manuelle Beispiele bestätigt; Nachweisgrenze",
+      "evidence": "E06, E07; Code",
+      "assessment": "Direkter Sprung und Wiedereröffnung laut Madalina nicht möglich. Auswahlrolle in Ausschnitten nicht sichtbar; keine alleinige bildliche Bestätigung der Logiksperre. Code changeStatus prüft allowedTransitions. Die Stichprobe der Lehrperson bleibt vorbehalten."
+    },
+    {
+      "criterion": "U2.3",
+      "status": "Geprüfte Rollentrennung manuell bestätigt",
+      "evidence": "Ausdrückliche Klarstellung von Madalina",
+      "assessment": "Madalina bestätigt: Sam sieht keine Entwürfe; Ben sieht nur seine eigenen Entwürfe. Die frühere Namensverwechslung ist geklärt. Zusammen mit den bereits dokumentierten Rollenaktionen ist die geprüfte Rollentrennung bestätigt."
+    },
+    {
+      "criterion": "U2.4",
+      "status": "Verlauf belegt",
+      "evidence": "E03, E07, E08",
+      "assessment": "Statusfolge, Zeitpunkt, Person und Rolle sichtbar. E03 zeigt den manuell erstellten Antrag; Demoereignisse in E07 werden nicht als neue Testaktionen ausgegeben."
+    },
+    {
+      "criterion": "U2.5",
+      "status": "Bestanden, manuell",
+      "evidence": "E08 und ausdrückliche Reload-Bestätigung",
+      "assessment": "Madalina bestätigt ausdrücklich, dass Screenshot E08 nach einem Reload aufgenommen wurde und Daten sowie Statusverlauf korrekt erhalten blieben."
+    },
+    {
+      "criterion": "U3.2",
+      "status": "Erstellen/Bearbeiten/Löschen und Abbrechen bestätigt",
+      "evidence": "E09, E11; manuelle Bestätigung",
+      "assessment": "Bearbeitung ohne Duplikat, Löschung nach OK und nun auch Cancel bestätigt: Bei Abbrechen bleibt die Ciorna bzw. der Entwurf erhalten. Reload nach bestätigter Löschung ist ein gesonderter noch nicht ausdrücklich berichteter US-04-AK."
+    },
+    {
+      "criterion": "U3.3",
+      "status": "Bestanden, manuell",
+      "evidence": "E10 und ausdrückliche Sortierbestätigung",
+      "assessment": "Kombinierter Filter bereits belegt. Madalina bestätigt zusätzlich die korrekte Reihenfolge der Erstellungsdaten sowohl bei Neueste zuerst als auch bei Älteste zuerst."
+    },
+    {
+      "criterion": "U3.4",
+      "status": "Zahlenvergleich und Aktualisierung bestätigt",
+      "evidence": "E16, E18; manueller Bericht",
+      "assessment": "Zuvor fünf offene Fälle gezählt und angezeigt. Nach Ablehnung eines offenen Antrags laut Madalina nun vier offene Fälle angezeigt. Aktualisierung nach Entscheidung bestätigt. Reiner Filterwechsel bei unverändertem Datenstand bleibt als zusätzlicher US-08-AK separat."
+    },
+    {
+      "criterion": "U3.5",
+      "status": "Erfolg, Lade- und Fehlerzustand belegt",
+      "evidence": "E05, E15, E17",
+      "assessment": "Reale DNS-Antwort, verständlicher Offlinefehler und nun DNS-Abfrage läuft … mit visuell deaktiviertem Abfragebutton dokumentiert."
+    },
+    {
+      "criterion": "U4.1",
+      "status": "Bestanden für geprüfte Regeln",
+      "evidence": "E12, E13",
+      "assessment": "Ungültige IPv4, gleiche alte/neue Werte und zu kurze Begründung: Feldmeldungen; Speicherung laut Madalina verhindert."
+    },
+    {
+      "criterion": "U4.2",
+      "status": "Drei eigene Negativbeispiele bestanden",
+      "evidence": "E12, E13",
+      "assessment": "Drei unterschiedliche Regeln mit Feldfeedback geprüft. Die drei später von der Lehrperson gewählten Eingaben sind dadurch nicht vorweggenommen."
+    },
+    {
+      "criterion": "U4.3",
+      "status": "Bestanden, manuell",
+      "evidence": "Frühere Testbestätigung",
+      "assessment": "Zweimaliges schnelles Absenden erzeugt laut Madalina genau einen Datensatz. Keine eigene Screenshot- oder Videoaufnahme für den Doppelklick behauptet."
+    },
+    {
+      "criterion": "U4.4",
+      "status": "Bestanden für leere Filterliste",
+      "evidence": "E14",
+      "assessment": "Null Treffer mit verständlicher Hilfestellung. Fehlender/beschädigter Speicher ist ein gesonderter Fall."
+    },
+    {
+      "criterion": "U4.5",
+      "status": "Bestanden für Offline-DNS-Szenario",
+      "evidence": "E15",
+      "assessment": "Gezielt fehlgeschlagener Zugriff erzeugt die verständliche Dienst-nicht-erreichbar-Meldung statt einer abgestürzten Ansicht. Kein Nachweis sämtlicher Speicher-/Timeoutfehler."
+    }
+  ],
+  "sourceHashesAtIntegration": {
+    "index.html": "10f1a6909a023e58fbfbfcfbc8d7684f72dfa4a2901af394d99bea5b95745390",
+    "style.css": "e7169ec9d32371b845b1eafe17bc1e6f9f6c070eb40c920066ed8242f5fdc3ed",
+    "boot.js": "bad3df7c9b23f70c110ed339487b00e127b288e0735f6d1aa44654b628d0bc1d",
+    "build.js": "053625c4ad70f82eb1dd9d2e91f113dea526b3e1e5325b1eccf4c20124d99d33",
+    "dist\\app.bundle.js": "9c039f37aa0d1e82dffef83f57c690caff6f6cd8b0e6058cff0038f611ea4aec",
+    "js\\app.js": "b2b2f0387cdda616fc918646a4ae8efa9aa6076a0a18c4a9df6d358630ee19c2",
+    "js\\config.js": "086655fdc154f42e555725b756f38fd69bbfbb95d7f7f8004f79e0edadc012a7",
+    "js\\dns.js": "ad64d60077a20d02cdeabe86bf642c4ab8a96b25a84ff31907810964daf1005b",
+    "js\\model.js": "6f0bcca9f384cc3cda7031bf962293576c55fc109a182f3dbac535bf6b6f1289",
+    "js\\storage.js": "f38bee0f021d405d21641acaf7bb50bd8b0f7241bfb5d456663f1008da4c4d32",
+    "js\\view.js": "eb6329a3557d817885933fd28f6ce0b4621b138d2c7ca27c382344c9c54f0d45"
+  },
+  "backup": "C:\\Workspace\\GIBB_CH\\Sem IV\\WEB\\DNS-Antragportal-Archiv\\nachweise-20261208-132023",
+  "lastConfirmationAt": "2026-12-08T13:44:05.801591"
+}

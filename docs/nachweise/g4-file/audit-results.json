@@ -1,0 +1,409 @@
+{
+  "browser": [
+    {
+      "test": "File classic bundle loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "One main and h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Every static input has label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Keyboard reaches submit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Keyboard creates request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Keyboard selects DNS role",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Decision focus visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Keyboard approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "History keyboard accessible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "History contains roles and stages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Approval survives reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "10 demo records plus existing record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Combined filters UI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Ascending date sort",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Open statistic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Three field errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Invalid form not saved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "No page overflow 375",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Navigation visible 375",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "No page overflow 768",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Navigation visible 768",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "No page overflow 1280",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Navigation visible 1280",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "Live DNS fetch",
+      "pass": true,
+      "detail": "Abfrage abgeschlossen. Antwortrecords: 2"
+    },
+    {
+      "test": "DNS failure feedback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "No inline handlers in live DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "No uncaught own-code errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "static": {
+    "source_var": 0,
+    "bundle_var": 0,
+    "inline_style": 0,
+    "inline_handlers": 0,
+    "important": false,
+    "unsafe_innerHTML": false,
+    "max_named_source_function": 32,
+    "functions": [
+      {
+        "file": "app.js",
+        "declaration": "async function starteLookup(event) {",
+        "lines": 32
+      },
+      {
+        "file": "app.js",
+        "declaration": "function initialisiereLookup() {",
+        "lines": 3
+      },
+      {
+        "file": "app.js",
+        "declaration": "function refresh() {",
+        "lines": 12
+      },
+      {
+        "file": "app.js",
+        "declaration": "function resetForm() {",
+        "lines": 4
+      },
+      {
+        "file": "app.js",
+        "declaration": "function commit(next, message) {",
+        "lines": 8
+      },
+      {
+        "file": "app.js",
+        "declaration": "function editDraft(id) {",
+        "lines": 9
+      },
+      {
+        "file": "app.js",
+        "declaration": "function removeDraft(id) {",
+        "lines": 7
+      },
+      {
+        "file": "app.js",
+        "declaration": "function transition(id, target, reason) {",
+        "lines": 6
+      },
+      {
+        "file": "app.js",
+        "declaration": "function saveDraft(event) {",
+        "lines": 17
+      },
+      {
+        "file": "app.js",
+        "declaration": "function migrate() {",
+        "lines": 12
+      },
+      {
+        "file": "app.js",
+        "declaration": "function initializeControls() {",
+        "lines": 24
+      },
+      {
+        "file": "app.js",
+        "declaration": "function start() {",
+        "lines": 15
+      },
+      {
+        "file": "dns.js",
+        "declaration": "export async function frageDnsAb(name, typ) {",
+        "lines": 29
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function normalisiereName(wert) {",
+        "lines": 3
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function istDnsName(wert) {",
+        "lines": 7
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function istIpv4(wert) {",
+        "lines": 5
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function pruefeAntrag(daten) {",
+        "lines": 23
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function getUser(id) {",
+        "lines": 5
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function requireOwnDraft(row, actorId) {",
+        "lines": 5
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function historyEntry(actorId, status, reason, at = new Date().toISOString()) {",
+        "lines": 3
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function bereiteSpeicherungVor(liste, daten, id, actorId) {",
+        "lines": 17
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function entferneEntwurf(liste, id, actorId) {",
+        "lines": 4
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function visibleRequests(rows, actorId) {",
+        "lines": 5
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function allowedTransitions(row, actorId) {",
+        "lines": 7
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function changeStatus(rows, id, target, actorId, reason = '') {",
+        "lines": 12
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function filterRequests(rows, actorId, status = '', art = '', sort = 'desc') {",
+        "lines": 6
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function openCount(rows, actorId) {",
+        "lines": 3
+      },
+      {
+        "file": "model.js",
+        "declaration": "function validDate(value) {",
+        "lines": 3
+      },
+      {
+        "file": "model.js",
+        "declaration": "function validateHistory(row) {",
+        "lines": 20
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function validateLegacy(rows) {",
+        "lines": 11
+      },
+      {
+        "file": "model.js",
+        "declaration": "export function validateRows(rows) {",
+        "lines": 13
+      },
+      {
+        "file": "storage.js",
+        "declaration": "export function loadState(store = localStorage) {",
+        "lines": 11
+      },
+      {
+        "file": "storage.js",
+        "declaration": "export function saveState(rows, store = localStorage) {",
+        "lines": 4
+      },
+      {
+        "file": "storage.js",
+        "declaration": "export function migrateLegacy(rows, ownerId) {",
+        "lines": 5
+      },
+      {
+        "file": "storage.js",
+        "declaration": "function demoRecord(index) {",
+        "lines": 18
+      },
+      {
+        "file": "storage.js",
+        "declaration": "export function addDemo(rows) {",
+        "lines": 4
+      },
+      {
+        "file": "view.js",
+        "declaration": "export function zeigeMeldung(text, fehler = false) {",
+        "lines": 5
+      },
+      {
+        "file": "view.js",
+        "declaration": "export function aktualisiereFormular() {",
+        "lines": 10
+      },
+      {
+        "file": "view.js",
+        "declaration": "export function zeigeFeldfehler(fehler) {",
+        "lines": 8
+      },
+      {
+        "file": "view.js",
+        "declaration": "function textElement(tag, text) {",
+        "lines": 5
+      },
+      {
+        "file": "view.js",
+        "declaration": "export function fuelleFormular(eintrag) {",
+        "lines": 7
+      },
+      {
+        "file": "view.js",
+        "declaration": "export function leereFormular() {",
+        "lines": 6
+      },
+      {
+        "file": "view.js",
+        "declaration": "export function renderDns(records) {",
+        "lines": 8
+      },
+      {
+        "file": "view.js",
+        "declaration": "function text(tag, value) {",
+        "lines": 5
+      },
+      {
+        "file": "view.js",
+        "declaration": "function button(label, action) {",
+        "lines": 7
+      },
+      {
+        "file": "view.js",
+        "declaration": "function appendDecision(card, row, targets, actions) {",
+        "lines": 21
+      },
+      {
+        "file": "view.js",
+        "declaration": "function appendActions(card, row, actorId, actions) {",
+        "lines": 9
+      },
+      {
+        "file": "view.js",
+        "declaration": "function createCard(row, actorId, actions) {",
+        "lines": 20
+      },
+      {
+        "file": "view.js",
+        "declaration": "export function renderRequests(rows, actorId, actions) {",
+        "lines": 7
+      }
+    ],
+    "readme_exists": false,
+    "git_exists": false,
+    "source_hashes": {
+      "index.html": "10f1a6909a023e58fbfbfcfbc8d7684f72dfa4a2901af394d99bea5b95745390",
+      "style.css": "e7169ec9d32371b845b1eafe17bc1e6f9f6c070eb40c920066ed8242f5fdc3ed",
+      "boot.js": "bad3df7c9b23f70c110ed339487b00e127b288e0735f6d1aa44654b628d0bc1d",
+      "js\\app.js": "b2b2f0387cdda616fc918646a4ae8efa9aa6076a0a18c4a9df6d358630ee19c2",
+      "js\\config.js": "086655fdc154f42e555725b756f38fd69bbfbb95d7f7f8004f79e0edadc012a7",
+      "js\\dns.js": "ad64d60077a20d02cdeabe86bf642c4ab8a96b25a84ff31907810964daf1005b",
+      "js\\model.js": "6f0bcca9f384cc3cda7031bf962293576c55fc109a182f3dbac535bf6b6f1289",
+      "js\\storage.js": "f38bee0f021d405d21641acaf7bb50bd8b0f7241bfb5d456663f1008da4c4d32",
+      "js\\view.js": "eb6329a3557d817885933fd28f6ce0b4621b138d2c7ca27c382344c9c54f0d45",
+      "dist\\app.bundle.js": "9c039f37aa0d1e82dffef83f57c690caff6f6cd8b0e6058cff0038f611ea4aec"
+    }
+  }
+}

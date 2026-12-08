@@ -1,0 +1,76 @@
+DNS-Antragportal – Einstieg und Dateistruktur
+
+1. ANWENDUNG ÖFFNEN
+index.html doppelklicken. Den Projektordner am bisherigen Ort behalten.
+boot.js lädt dabei dist/app.bundle.js. Kein Server und kein npm-Aufruf nötig.
+Die Daten liegen im Browserprofil, nicht im Projektordner. Privates Browsen,
+Löschen von Browserdaten oder Verschieben der Datei kann ihre Verfügbarkeit ändern.
+HTTP und file:// verwenden getrennte Speicherbereiche.
+
+2. DIE SECHS ANWENDUNGSMODULE IN js/
+config.js  – feste Werte: Rollen, Personen, Status, Speichername und API-Adresse.
+model.js   – Eingaben prüfen, Anträge ändern, Rechte, Status und Verlauf prüfen.
+             Keine DOM-Ausgabe und kein direkter Zugriff auf localStorage/fetch.
+storage.js – Daten laden/speichern und zehn Beispieldatensätze bereitstellen.
+view.js    – Formulare, Meldungen, Karten und DNS-Ergebnisse im DOM darstellen.
+dns.js     – öffentliche DNS-Daten abfragen, Fehler und Timeout behandeln.
+app.js     – Benutzeraktionen verbinden; Zustand und Ablauf der Oberfläche steuern.
+
+Lernweg: index.html -> app.js -> model.js -> storage.js -> view.js.
+Beispiel Speichern: Formulardaten lesen, prüfen, neuen Datensatz vorbereiten,
+speichern, Zustand übernehmen, Liste und Rückmeldung aktualisieren.
+Bei einem Speicherfehler bleiben die Eingaben erhalten; kein falscher Erfolg.
+
+3. WEITERE DATEIEN
+style.css           – Gestaltung und responsive Darstellung.
+boot.js             – wählt den Startweg: Module bei HTTP, Bundle bei Doppelklick.
+dist/app.bundle.js  – automatisch erzeugte Kopie der sechs Module; nicht manuell ändern.
+build.js            – verbindet die sechs bekannten Dateien in fester Reihenfolge.
+tests/              – automatische Prüfungen; nicht Bestandteil der Benutzeroberfläche.
+docs/               – User Stories, Zustandsdiagramm und Nachweise.
+package.json        – Befehle und Entwicklungsabhängigkeit Acorn.
+package-lock.json   – festgelegte Paketversionen.
+node_modules/       – installierte Fremdbibliothek; nicht in Git aufnehmen.
+.gitignore          – schliesst Pakete und temporäre Testergebnisse aus Git aus.
+
+4. ENTWICKLUNG UND PRÜFUNG
+Im Projektordner, mit installiertem Node.js/npm:
+npm ci                 – installiert die festgelegte Entwicklungsabhängigkeit.
+npm run build          – erzeugt das Bundle und prüft G4.2/G4.4.
+npm test               – prüft Fachlogik, Speicher, Struktur und Build.
+npm run check:quality  – prüft die Codequalität ohne Neubau.
+Nach Änderungen in js/ immer neu bauen, damit beide Startwege übereinstimmen.
+Die HTTP-Imports und boot.js verwenden gemeinsam ?v=3 gegen alte Modul-Caches.
+Bei der nächsten ausgelieferten Version diese Kennung in index.html, boot.js und
+allen Modul-Imports gemeinsam erhöhen. Der Build entfernt die Kennung nur beim
+Zuordnen der Quelldateien; Speichername und vorhandene Daten bleiben unverändert.
+Bei einer alten offenen Seite einmal http://127.0.0.1:8766/?v=3 öffnen.
+Der Build unterstützt nur die bekannten sechs Dateien und direkte benannte Exporte.
+Imports ohne Umbenennung; Abhängigkeiten müssen in der Liste vorher stehen.
+Neue Modulformen benötigen eine bewusste Anpassung und Tests.
+
+HTTP-Start mit installiertem Python:
+python -m http.server 8766 --bind 127.0.0.1
+Dann http://127.0.0.1:8766 öffnen. Ctrl+C beendet den Server.
+
+Browserprüfungen mit uv und installiertem Chrome/Edge:
+uv run --with playwright python tests/file_start_test.py
+uv run --with playwright python tests/rubric_audit.py
+uv run --with playwright python tests/rubric_audit.py --file
+
+5. BEDIENUNG UND GRENZEN
+Anna und Ben: Antragsteller/in. Sam: DNS-Verantwortliche/r.
+Die Auswahl simuliert eine Identität, keine sichere Anmeldung.
+Eigene Entwürfe können erfasst, bearbeitet und gelöscht werden.
+Einreichen -> In Prüfung -> Genehmigt oder Abgelehnt; jede Änderung hat einen Verlauf.
+Genehmigung verändert keine echten DNS-Einträge. Lookup liest öffentliche DNS-Daten.
+Der Demobutton ergänzt insgesamt zehn Beispiele, ohne vorhandene IDs zu ersetzen.
+Nur erfundene Daten und öffentliche DNS-Namen verwenden.
+
+6. GIT UND SCHULABGABE
+In Git gehören Anwendung, js/, dist/, build.js, aktuelle tests/, package-Dateien
+sowie die endgültigen Dokumente und Nachweise in docs/.
+Nicht hinein gehören node_modules/, temporäre Testprofile und alte Backups.
+Die bisherige Version und ausgeräumte Dateien liegen neben dem Projekt im Ordner
+DNS-Antragportal-Archiv. Nichts daraus wird von der Anwendung geladen.
+Diese Einstiegshilfe ersetzt noch nicht das vollständige README gemäss Raster.

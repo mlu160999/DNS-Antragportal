@@ -1,0 +1,37 @@
+@startuml
+skinparam shadowing false
+title DNS-Antragportal – Lebenszyklus eines Antrags
+' Referenzen der Spezifikation v2: js/config.js, js/model.js, js/storage.js, js/app.js
+footer Spezifikation v2 | js/config.js, js/model.js, js/storage.js, js/app.js
+state "Entwurf" as E
+state "Eingereicht" as S
+state "In Prüfung" as P
+state "Genehmigt" as G
+state "Abgelehnt" as A
+[*] --> E : Entwurf speichern
+[Antragsteller/in; gültige Angaben]
+E : intern: eigene Angaben bearbeiten
+[Antragsteller/in = Eigentümer/in]
+E --> S : Einreichen
+[Antragsteller/in = Eigentümer/in]
+E --> [*] : Löschen
+[eigener Entwurf; Bestätigung]
+S --> P : Prüfung starten
+[DNS-Verantwortliche/r]
+P --> G : Genehmigen
+[DNS-Verantwortliche/r; Begründung 10–500 Zeichen]
+P --> A : Ablehnen
+[DNS-Verantwortliche/r; Begründung 10–500 Zeichen]
+G --> [*]
+A --> [*]
+note bottom of P
+Statuswechsel: Zeitpunkt, Akteur, Rolle, Zielstatus und Grund.
+Keine Wiedereröffnung; Fehler ändern den Zustand nicht.
+Genehmigung ändert keine echten DNS-Einträge.
+end note
+legend
+Endknoten nach Entscheidung: Bearbeitung beendet, Daten bleiben.
+Endknoten nach Löschen: eigener Entwurf wird entfernt.
+Neuanlage/Änderung sind Antragsarten, keine Status.
+endlegend
+@enduml

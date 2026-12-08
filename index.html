@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DNS-Antragportal</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="boot.js?v=3"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>DNS-Antragportal</h1>
+    <p>DNS-Anträge vorbereiten. Änderungen nachvollziehbar erfassen.</p>
+    <nav aria-label="Hauptnavigation">
+      <a href="#antrag">Antrag erfassen</a><a href="#liste">Antragsübersicht</a><a href="#lookup">DNS Lookup</a>
+    </nav>
+  </header>
+  <main>
+    <noscript>Bitte JavaScript aktivieren, um Anträge zu bearbeiten.</noscript>
+    <section class="card" aria-labelledby="rollenTitel">
+      <h2 id="rollenTitel">Demo-Identität und Daten</h2>
+      <label for="userSelect">Person / Rolle</label><select id="userSelect"></select>
+      <p id="roleInfo"></p><button id="demoButton" type="button">10 Demodatensätze ergänzen</button>
+      <div id="migration" hidden>
+        <p>Alte Entwürfe ohne Eigentümer gefunden. Nichts wurde zugeordnet. Wählen Sie Anna oder Ben als Eigentümer aller Altentwürfe und bestätigen Sie bewusst. Der alte Speicher bleibt erhalten.</p>
+        <button id="migrateButton" type="button">Altentwürfe dieser Person zuordnen</button>
+      </div>
+    </section>
+    <p id="meldung" role="status" aria-live="polite" tabindex="-1"></p>
+    <div class="layout">
+      <section class="card" id="antrag" aria-labelledby="formularTitel">
+        <h2 id="formularTitel">Neuen Entwurf erfassen</h2>
+        <form id="antragForm" novalidate>
+          <fieldset id="antragFelder">
+            <legend>Angaben zum DNS-Antrag</legend>
+            <label for="art">Antragsart</label>
+            <select id="art" name="art" aria-describedby="artFehler"><option value="neuanlage">Neuanlage</option><option value="aenderung">Änderung</option></select>
+            <p id="artFehler" class="field-error"></p>
+            <label for="name">DNS-Name</label>
+            <input id="name" name="name" required maxlength="253" placeholder="host.example.org" aria-describedby="nameHilfe nameFehler" autocomplete="off">
+            <small id="nameHilfe">Vollständiger Hostname ohne https:// oder Pfad. In dieser Lernversion nur ASCII-Namen.</small>
+            <p id="nameFehler" class="field-error"></p>
+            <label for="typ">Record-Typ</label>
+            <select id="typ" name="typ" aria-describedby="typFehler"><option value="A">A</option><option value="CNAME">CNAME</option></select>
+            <p id="typFehler" class="field-error"></p>
+            <div id="altGruppe" hidden>
+              <label for="alt">Bisheriger Wert</label>
+              <input id="alt" name="alt" disabled maxlength="253" aria-describedby="altHilfe altFehler">
+              <small id="altHilfe">Manuelle Angabe; nicht automatisch durch DNS Lookup bestätigt.</small>
+              <p id="altFehler" class="field-error"></p>
+            </div>
+            <label for="wert" id="wertLabel">Gewünschte IPv4-Adresse</label>
+            <input id="wert" name="wert" required maxlength="253" placeholder="192.0.2.10" aria-describedby="wertFehler">
+            <p id="wertFehler" class="field-error"></p>
+            <label for="grund">Begründung</label>
+            <textarea id="grund" name="grund" required minlength="10" maxlength="500" rows="3" aria-describedby="grundHilfe grundFehler"></textarea>
+            <small id="grundHilfe">10 bis 500 Zeichen. Warum wird der Eintrag benötigt oder geändert?</small>
+            <p id="grundFehler" class="field-error"></p>
+            <div class="actions"><button type="submit" id="speichern">Entwurf speichern</button><button type="button" id="abbrechen" class="secondary">Formular zurücksetzen</button></div>
+          </fieldset>
+        </form>
+      </section>
+      <section class="card" id="liste" aria-labelledby="listenTitel">
+        <h2 id="listenTitel">Antragsübersicht</h2>
+        <p>Speicherung nur in diesem Browser. Keine Synchronisierung zwischen Geräten.</p>
+        <p id="statistik"></p>
+        <div class="filters">
+          <div><label for="statusFilter">Statusfilter</label><select id="statusFilter"><option value="">Alle Status</option></select></div>
+          <div><label for="artFilter">Artfilter</label><select id="artFilter"><option value="">Alle Arten</option><option value="neuanlage">Neuanlage</option><option value="aenderung">Änderung</option></select></div>
+          <div><label for="sortOrder">Erstellungsdatum</label><select id="sortOrder"><option value="desc">Neueste zuerst</option><option value="asc">Älteste zuerst</option></select></div>
+        </div>
+        <p id="anzahl"></p><div id="antraege"></div>
+      </section>
+    </div>
+    <section class="card" id="lookup" aria-labelledby="lookupTitel">
+      <h2 id="lookupTitel">Öffentlicher DNS Lookup</h2>
+      <p>Nur öffentliche Namen abfragen. Beim Start der Abfrage werden Name und Record-Typ an Google Public DNS gesendet. Keine internen Firmennamen eingeben.</p>
+      <form id="lookupForm" novalidate>
+        <label for="lookupName">Öffentlicher DNS-Name</label>
+        <input id="lookupName" required maxlength="253" placeholder="example.org" aria-describedby="lookupFehler">
+        <p id="lookupFehler" class="field-error"></p>
+        <label for="lookupTyp">Record-Typ</label>
+        <select id="lookupTyp"><option value="A">A</option><option value="CNAME">CNAME</option></select>
+        <button id="lookupButton" type="submit">DNS abfragen</button>
+      </form>
+      <p id="lookupStatus" role="status" aria-live="polite"></p>
+      <ul id="lookupErgebnis"></ul>
+    </section>
+  </main>
+  <footer>DNS-Antragportal · Lokaler Demonstrator · Rollenwechsel simuliert Berechtigungen; keine Sicherheitsgrenze.</footer>
+</body>
+</html>

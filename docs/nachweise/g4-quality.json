@@ -1,0 +1,1490 @@
+{
+  "scope": "Own active JS/HTML, including bundle, tools and JS tests; excluding backups/node_modules/reports",
+  "files": [
+    {
+      "file": "boot.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "boot.js",
+          "name": "(anonymous)",
+          "line": 9,
+          "lines": 3
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "build.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "build.js",
+          "name": "classicSource",
+          "line": 10,
+          "lines": 28
+        },
+        {
+          "file": "build.js",
+          "name": "(anonymous)",
+          "line": 27,
+          "lines": 1
+        },
+        {
+          "file": "build.js",
+          "name": "createBundle",
+          "line": 40,
+          "lines": 8
+        },
+        {
+          "file": "build.js",
+          "name": "(anonymous)",
+          "line": 40,
+          "lines": 1
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "dist/app.bundle.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "dist/app.bundle.js",
+          "name": "normalisiereName",
+          "line": 31,
+          "lines": 3
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "istDnsName",
+          "line": 36,
+          "lines": 7
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 41,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "istIpv4",
+          "line": 45,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 47,
+          "lines": 2
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "pruefeAntrag",
+          "line": 52,
+          "lines": 23
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 54,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "getUser",
+          "line": 78,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 79,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "requireOwnDraft",
+          "line": 85,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "historyEntry",
+          "line": 92,
+          "lines": 3
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "bereiteSpeicherungVor",
+          "line": 97,
+          "lines": 17
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 100,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 103,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 112,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "entferneEntwurf",
+          "line": 116,
+          "lines": 4
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 117,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 118,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "visibleRequests",
+          "line": 123,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 125,
+          "lines": 2
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "allowedTransitions",
+          "line": 130,
+          "lines": 7
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "changeStatus",
+          "line": 139,
+          "lines": 12
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 140,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 149,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "filterRequests",
+          "line": 153,
+          "lines": 6
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 155,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 156,
+          "lines": 2
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "openCount",
+          "line": 161,
+          "lines": 3
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 162,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "validDate",
+          "line": 166,
+          "lines": 3
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "validateHistory",
+          "line": 170,
+          "lines": 20
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "validateLegacy",
+          "line": 192,
+          "lines": 11
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 196,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "validateRows",
+          "line": 205,
+          "lines": 13
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "loadState",
+          "line": 225,
+          "lines": 11
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "saveState",
+          "line": 238,
+          "lines": 4
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "migrateLegacy",
+          "line": 244,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 246,
+          "lines": 2
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "demoRecord",
+          "line": 253,
+          "lines": 18
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 267,
+          "lines": 2
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "addDemo",
+          "line": 273,
+          "lines": 4
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 274,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 275,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 275,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "zeigeMeldung",
+          "line": 285,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "aktualisiereFormular",
+          "line": 292,
+          "lines": 10
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "zeigeFeldfehler",
+          "line": 304,
+          "lines": 8
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "textElement",
+          "line": 313,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "fuelleFormular",
+          "line": 320,
+          "lines": 7
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "leereFormular",
+          "line": 329,
+          "lines": 6
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "renderDns",
+          "line": 337,
+          "lines": 8
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "text",
+          "line": 347,
+          "lines": 5
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "button",
+          "line": 353,
+          "lines": 7
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "appendDecision",
+          "line": 361,
+          "lines": 21
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 373,
+          "lines": 8
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "appendActions",
+          "line": 383,
+          "lines": 9
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 385,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 385,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 390,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "createCard",
+          "line": 393,
+          "lines": 20
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "renderRequests",
+          "line": 415,
+          "lines": 7
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "frageDnsAb",
+          "line": 428,
+          "lines": 29
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 435,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 443,
+          "lines": 3
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "starteLookup",
+          "line": 467,
+          "lines": 32
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "initialisiereLookup",
+          "line": 501,
+          "lines": 3
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 513,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "refresh",
+          "line": 515,
+          "lines": 12
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "resetForm",
+          "line": 528,
+          "lines": 4
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "commit",
+          "line": 533,
+          "lines": 8
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "editDraft",
+          "line": 542,
+          "lines": 9
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 544,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "removeDraft",
+          "line": 552,
+          "lines": 7
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "transition",
+          "line": 560,
+          "lines": 6
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "saveDraft",
+          "line": 567,
+          "lines": 17
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 582,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "migrate",
+          "line": 585,
+          "lines": 12
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "initializeControls",
+          "line": 598,
+          "lines": 24
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 604,
+          "lines": 6
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 610,
+          "lines": 3
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 613,
+          "lines": 4
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "(anonymous)",
+          "line": 620,
+          "lines": 1
+        },
+        {
+          "file": "dist/app.bundle.js",
+          "name": "start",
+          "line": 623,
+          "lines": 15
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "index.html",
+      "inlineHandlers": 0,
+      "violations": []
+    },
+    {
+      "file": "js/app.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "js/app.js",
+          "name": "starteLookup",
+          "line": 9,
+          "lines": 32
+        },
+        {
+          "file": "js/app.js",
+          "name": "initialisiereLookup",
+          "line": 43,
+          "lines": 3
+        },
+        {
+          "file": "js/app.js",
+          "name": "(anonymous)",
+          "line": 55,
+          "lines": 1
+        },
+        {
+          "file": "js/app.js",
+          "name": "refresh",
+          "line": 57,
+          "lines": 12
+        },
+        {
+          "file": "js/app.js",
+          "name": "resetForm",
+          "line": 70,
+          "lines": 4
+        },
+        {
+          "file": "js/app.js",
+          "name": "commit",
+          "line": 75,
+          "lines": 8
+        },
+        {
+          "file": "js/app.js",
+          "name": "editDraft",
+          "line": 84,
+          "lines": 9
+        },
+        {
+          "file": "js/app.js",
+          "name": "(anonymous)",
+          "line": 86,
+          "lines": 1
+        },
+        {
+          "file": "js/app.js",
+          "name": "removeDraft",
+          "line": 94,
+          "lines": 7
+        },
+        {
+          "file": "js/app.js",
+          "name": "transition",
+          "line": 102,
+          "lines": 6
+        },
+        {
+          "file": "js/app.js",
+          "name": "saveDraft",
+          "line": 109,
+          "lines": 17
+        },
+        {
+          "file": "js/app.js",
+          "name": "(anonymous)",
+          "line": 124,
+          "lines": 1
+        },
+        {
+          "file": "js/app.js",
+          "name": "migrate",
+          "line": 127,
+          "lines": 12
+        },
+        {
+          "file": "js/app.js",
+          "name": "initializeControls",
+          "line": 140,
+          "lines": 24
+        },
+        {
+          "file": "js/app.js",
+          "name": "(anonymous)",
+          "line": 146,
+          "lines": 6
+        },
+        {
+          "file": "js/app.js",
+          "name": "(anonymous)",
+          "line": 152,
+          "lines": 3
+        },
+        {
+          "file": "js/app.js",
+          "name": "(anonymous)",
+          "line": 155,
+          "lines": 4
+        },
+        {
+          "file": "js/app.js",
+          "name": "(anonymous)",
+          "line": 162,
+          "lines": 1
+        },
+        {
+          "file": "js/app.js",
+          "name": "start",
+          "line": 165,
+          "lines": 15
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "js/config.js",
+      "forbiddenDeclarations": 0,
+      "functions": [],
+      "violations": []
+    },
+    {
+      "file": "js/dns.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "js/dns.js",
+          "name": "frageDnsAb",
+          "line": 5,
+          "lines": 29
+        },
+        {
+          "file": "js/dns.js",
+          "name": "(anonymous)",
+          "line": 12,
+          "lines": 1
+        },
+        {
+          "file": "js/dns.js",
+          "name": "(anonymous)",
+          "line": 20,
+          "lines": 3
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "js/model.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "js/model.js",
+          "name": "normalisiereName",
+          "line": 5,
+          "lines": 3
+        },
+        {
+          "file": "js/model.js",
+          "name": "istDnsName",
+          "line": 10,
+          "lines": 7
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 15,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "istIpv4",
+          "line": 19,
+          "lines": 5
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 21,
+          "lines": 2
+        },
+        {
+          "file": "js/model.js",
+          "name": "pruefeAntrag",
+          "line": 26,
+          "lines": 23
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 28,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "getUser",
+          "line": 52,
+          "lines": 5
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 53,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "requireOwnDraft",
+          "line": 59,
+          "lines": 5
+        },
+        {
+          "file": "js/model.js",
+          "name": "historyEntry",
+          "line": 66,
+          "lines": 3
+        },
+        {
+          "file": "js/model.js",
+          "name": "bereiteSpeicherungVor",
+          "line": 71,
+          "lines": 17
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 74,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 77,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 86,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "entferneEntwurf",
+          "line": 90,
+          "lines": 4
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 91,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 92,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "visibleRequests",
+          "line": 97,
+          "lines": 5
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 99,
+          "lines": 2
+        },
+        {
+          "file": "js/model.js",
+          "name": "allowedTransitions",
+          "line": 104,
+          "lines": 7
+        },
+        {
+          "file": "js/model.js",
+          "name": "changeStatus",
+          "line": 113,
+          "lines": 12
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 114,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 123,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "filterRequests",
+          "line": 127,
+          "lines": 6
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 129,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 130,
+          "lines": 2
+        },
+        {
+          "file": "js/model.js",
+          "name": "openCount",
+          "line": 135,
+          "lines": 3
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 136,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "validDate",
+          "line": 140,
+          "lines": 3
+        },
+        {
+          "file": "js/model.js",
+          "name": "validateHistory",
+          "line": 144,
+          "lines": 20
+        },
+        {
+          "file": "js/model.js",
+          "name": "validateLegacy",
+          "line": 166,
+          "lines": 11
+        },
+        {
+          "file": "js/model.js",
+          "name": "(anonymous)",
+          "line": 170,
+          "lines": 1
+        },
+        {
+          "file": "js/model.js",
+          "name": "validateRows",
+          "line": 179,
+          "lines": 13
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "js/storage.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "js/storage.js",
+          "name": "loadState",
+          "line": 5,
+          "lines": 11
+        },
+        {
+          "file": "js/storage.js",
+          "name": "saveState",
+          "line": 18,
+          "lines": 4
+        },
+        {
+          "file": "js/storage.js",
+          "name": "migrateLegacy",
+          "line": 24,
+          "lines": 5
+        },
+        {
+          "file": "js/storage.js",
+          "name": "(anonymous)",
+          "line": 26,
+          "lines": 2
+        },
+        {
+          "file": "js/storage.js",
+          "name": "demoRecord",
+          "line": 33,
+          "lines": 18
+        },
+        {
+          "file": "js/storage.js",
+          "name": "(anonymous)",
+          "line": 47,
+          "lines": 2
+        },
+        {
+          "file": "js/storage.js",
+          "name": "addDemo",
+          "line": 53,
+          "lines": 4
+        },
+        {
+          "file": "js/storage.js",
+          "name": "(anonymous)",
+          "line": 54,
+          "lines": 1
+        },
+        {
+          "file": "js/storage.js",
+          "name": "(anonymous)",
+          "line": 55,
+          "lines": 1
+        },
+        {
+          "file": "js/storage.js",
+          "name": "(anonymous)",
+          "line": 55,
+          "lines": 1
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "js/view.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "js/view.js",
+          "name": "zeigeMeldung",
+          "line": 7,
+          "lines": 5
+        },
+        {
+          "file": "js/view.js",
+          "name": "aktualisiereFormular",
+          "line": 14,
+          "lines": 10
+        },
+        {
+          "file": "js/view.js",
+          "name": "zeigeFeldfehler",
+          "line": 26,
+          "lines": 8
+        },
+        {
+          "file": "js/view.js",
+          "name": "textElement",
+          "line": 35,
+          "lines": 5
+        },
+        {
+          "file": "js/view.js",
+          "name": "fuelleFormular",
+          "line": 42,
+          "lines": 7
+        },
+        {
+          "file": "js/view.js",
+          "name": "leereFormular",
+          "line": 51,
+          "lines": 6
+        },
+        {
+          "file": "js/view.js",
+          "name": "renderDns",
+          "line": 59,
+          "lines": 8
+        },
+        {
+          "file": "js/view.js",
+          "name": "text",
+          "line": 69,
+          "lines": 5
+        },
+        {
+          "file": "js/view.js",
+          "name": "button",
+          "line": 75,
+          "lines": 7
+        },
+        {
+          "file": "js/view.js",
+          "name": "appendDecision",
+          "line": 83,
+          "lines": 21
+        },
+        {
+          "file": "js/view.js",
+          "name": "(anonymous)",
+          "line": 95,
+          "lines": 8
+        },
+        {
+          "file": "js/view.js",
+          "name": "appendActions",
+          "line": 105,
+          "lines": 9
+        },
+        {
+          "file": "js/view.js",
+          "name": "(anonymous)",
+          "line": 107,
+          "lines": 1
+        },
+        {
+          "file": "js/view.js",
+          "name": "(anonymous)",
+          "line": 107,
+          "lines": 1
+        },
+        {
+          "file": "js/view.js",
+          "name": "(anonymous)",
+          "line": 112,
+          "lines": 1
+        },
+        {
+          "file": "js/view.js",
+          "name": "createCard",
+          "line": 115,
+          "lines": 20
+        },
+        {
+          "file": "js/view.js",
+          "name": "renderRequests",
+          "line": 137,
+          "lines": 7
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "tests/app.test.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 11,
+          "lines": 4
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 15,
+          "lines": 4
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 19,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 20,
+          "lines": 5
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 25,
+          "lines": 4
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 29,
+          "lines": 11
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 40,
+          "lines": 5
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 41,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 42,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 43,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 50,
+          "lines": 6
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 53,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 54,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 56,
+          "lines": 15
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 60,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 61,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 63,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 65,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 69,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 76,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 76,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 76,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 77,
+          "lines": 14
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 88,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 91,
+          "lines": 8
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 93,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 96,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 103,
+          "lines": 16
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 108,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 113,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 115,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 115,
+          "lines": 1
+        },
+        {
+          "file": "tests/app.test.js",
+          "name": "(anonymous)",
+          "line": 117,
+          "lines": 1
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "tests/build.test.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "tests/build.test.js",
+          "name": "fromSources",
+          "line": 7,
+          "lines": 3
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 8,
+          "lines": 1
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 11,
+          "lines": 3
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 15,
+          "lines": 13
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 23,
+          "lines": 1
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 29,
+          "lines": 6
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 32,
+          "lines": 1
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 44,
+          "lines": 1
+        },
+        {
+          "file": "tests/build.test.js",
+          "name": "(anonymous)",
+          "line": 44,
+          "lines": 1
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "tests/quality.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "tests/quality.js",
+          "name": "visit",
+          "line": 7,
+          "lines": 8
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 11,
+          "lines": 1
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "inspectJavaScript",
+          "line": 17,
+          "lines": 19
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 22,
+          "lines": 12
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "inspectHtml",
+          "line": 38,
+          "lines": 4
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "ownFiles",
+          "line": 44,
+          "lines": 10
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "projectReport",
+          "line": 56,
+          "lines": 15
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 57,
+          "lines": 7
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 64,
+          "lines": 1
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 66,
+          "lines": 1
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 67,
+          "lines": 1
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 68,
+          "lines": 1
+        },
+        {
+          "file": "tests/quality.js",
+          "name": "(anonymous)",
+          "line": 69,
+          "lines": 1
+        }
+      ],
+      "violations": []
+    },
+    {
+      "file": "tests/quality.test.js",
+      "forbiddenDeclarations": 0,
+      "functions": [
+        {
+          "file": "tests/quality.test.js",
+          "name": "(anonymous)",
+          "line": 9,
+          "lines": 4
+        },
+        {
+          "file": "tests/quality.test.js",
+          "name": "(anonymous)",
+          "line": 14,
+          "lines": 5
+        },
+        {
+          "file": "tests/quality.test.js",
+          "name": "(anonymous)",
+          "line": 20,
+          "lines": 8
+        },
+        {
+          "file": "tests/quality.test.js",
+          "name": "(anonymous)",
+          "line": 31,
+          "lines": 4
+        },
+        {
+          "file": "tests/quality.test.js",
+          "name": "(anonymous)",
+          "line": 32,
+          "lines": 1
+        }
+      ],
+      "violations": []
+    }
+  ],
+  "maxFunctionLines": 32,
+  "forbiddenDeclarations": 0,
+  "inlineHandlers": 0,
+  "violations": []
+}

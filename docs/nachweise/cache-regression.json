@@ -1,0 +1,14 @@
+{
+  "roles": [
+    "Anna \u2013 Antragsteller/in",
+    "Ben \u2013 Antragsteller/in",
+    "Sam \u2013 DNS-Verantwortliche/r"
+  ],
+  "staleFilesUsed": [],
+  "errors": [],
+  "savedAndReloaded": [
+    "after-cache.example.org",
+    "before-cache.example.org"
+  ],
+  "existingDataPreserved": true
+}

@@ -1,0 +1,7 @@
+# Preserve delivered bytes, including source hashes in evidence reports.
+* -text
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.xlsx binary

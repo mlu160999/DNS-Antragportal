@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-07T14:35:28.591Z",
+  "check": "G4.3 loose comparison operators in own active JavaScript",
+  "files": [
+    "boot.js",
+    "build.js",
+    "dist/app.bundle.js",
+    "js/app.js",
+    "js/config.js",
+    "js/dns.js",
+    "js/model.js",
+    "js/storage.js",
+    "js/view.js",
+    "tests/app.test.js",
+    "tests/build.test.js",
+    "tests/quality.js",
+    "tests/quality.test.js"
+  ],
+  "violations": []
+}

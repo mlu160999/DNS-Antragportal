@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node build.js && npm run check:quality",
+    "check:quality": "node tests/quality.js",
+    "start": "python -m http.server 8766 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "acorn": "8.15.0"
+  }
+}

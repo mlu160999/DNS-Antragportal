@@ -1,0 +1,22 @@
+# Installierte Entwicklungsbibliotheken; mit npm ci wiederherstellbar.
+node_modules/
+
+# Temporäre Testergebnisse. Abgabenachweise liegen stattdessen in docs/nachweise/.
+tests/results/
+__pycache__/
+*.pyc
+
+# Lokale Arbeitskopien und Editor-/Betriebssystemdateien.
+backups/
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log
+
+# Zugangsdaten und lokale Konfiguration niemals versionieren.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
