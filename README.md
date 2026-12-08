@@ -31,11 +31,11 @@ Bei der Dokumentationsprüfung verwendet: Node.js 22.23.2, npm 10.9.8 und Python
 ### 3.1 Schnellstart per Doppelklick
 
 1. Den vollständigen Projektordner herunterladen und entpacken. Einzelne HTML- oder JS-Dateien reichen nicht.
-2. `index.html` in Chrome öffnen. `boot.js` und `dist/app.bundle.js` müssen am vorgesehenen Ort liegen.
+2. `index.html` in Chrome oder Firefox öffnen. `boot.js` und `dist/app.bundle.js` müssen am vorgesehenen Ort liegen.
 3. Unter «Person / Rolle» Anna, Ben oder Sam auswählen.
 4. Einen Antrag erfassen oder die Beispiele gemäss Abschnitt 4 laden.
 
-Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden in isolierten Chrome, Edge-Profilen und Mozilla geprüft; Zusätzlich bestätige ich den Doppelklick-Start auf einem anderen Rechner mit Kali Linux 2026.3 (Rolling Release) und Mozilla Firefox 140.15.0 ESR,in höchstens zwei Sekunden hat sich den App geoffnet. Details im Testprotokoll.
+Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden automatisiert in isolierten Chrome- und Edge-Profilen geprüft. Zusätzlich habe ich die Anwendung auf einem anderen Rechner mit Kali Linux 2026.3 (Rolling Release) und Mozilla Firefox 140.15.0 ESR manuell getestet. Beim Doppelklick auf `index.html` öffnete sich die Anwendung in höchstens zwei Sekunden. Daten und Löschungen blieben nach Reload und erneutem Öffnen erhalten. Details stehen im Testprotokoll.
 
 ### 3.2 HTTP-Start mit echten ES-Modulen
 
@@ -144,7 +144,7 @@ Zustandsdiagramm: `docs/DNS-Zustandsdiagramm-DE.pdf`; bearbeitbare Diagrammquell
 | `js/app.js` | Ereignisse und Anwendungszustand koordinieren; ruft Fachlogik, Speicherung, API und Darstellung auf. |
 | `build.js`, `dist/app.bundle.js` | Buildwerkzeug und erzeugte Doppelklick-Version; Bundle nicht manuell bearbeiten. |
 | `tests/` | Fachlogik-, Build-, Qualitäts- und Browsertests. |
-| `docs/` | Spezifikation, UML, README und Nachweise. |
+| `docs/` | Spezifikation, UML-Diagramme, Mockup und Testnachweise. |
 | `package.json`, `package-lock.json` | Befehle und festgelegte Entwicklungsabhängigkeit. |
 | `.gitignore` | Schliesst installierte Pakete, temporäre Testergebnisse und alte Backups aus. |
 
@@ -207,20 +207,20 @@ Verwendet wurde ein generativer KI-Assistent im Hermes Agent.
 
 ## 11. Spezifikation und Abweichungen — A08, A12
 
-Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v2: fünf Must-Stories (US-01 bis US-05), drei Should-Stories (US-06 bis US-08) und insgesamt 30 Akzeptanzkriterien. Could: keine zusätzliche Story für diese Abgabe eingeplant. Alle Musts und mindestens zwei der drei Shoulds müssen vollständig lauffähig sein. Die beschriebenen Funktionen sind im Code vorhanden; daraus wird keine vollständige AK-Abnahme abgeleitet. T01–T08 definieren die noch einzeln zu protokollierenden Abnahmeszenarien.
+Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v3: fünf Must-Stories (US-01 bis US-05), drei Should-Stories (US-06 bis US-08) und eine optionale Could-Story (US-09: Antrag als PDF exportieren). US-01 bis US-08 enthalten unverändert 30 Akzeptanzkriterien; US-09 ergänzt zwei weitere. US-09 ist nicht umgesetzt und nicht Bestandteil des aktuellen Lieferumfangs. Alle Musts und mindestens zwei der drei Shoulds müssen vollständig lauffähig sein. Die Funktionen von US-01 bis US-08 sind im Code vorhanden; daraus wird keine vollständige AK-Abnahme abgeleitet. T01–T08 beschreiben die Abnahmeszenarien. Bereits bestätigte Ergebnisse und verbleibende Nachweisgrenzen sind im Testprotokoll dokumentiert. Für die nicht implementierte US-09 wird kein bestandener Test behauptet.
 
-`docs/DNS-Zustandsdiagramm-DE.pdf` beschreibt den unveränderten Lebenszyklus; seine Referenzen zeigen jetzt auf `js/config.js`, `js/model.js`, `js/storage.js` und `js/app.js`. Das Zustandsdiagramm wird gemeinsam verwendet. Die zusätzlichen DTR-Diagramme liegen unter `docs/dtr/`: ein Use-Case-Diagramm, zwei Aktivitätsdiagramme und ein Sequenzdiagramm. Sammeldatei: `docs/dtr/DTR-UML-DNS-Antragportal-DE.pdf`; Die Diagramme wurden gegen den aktuellen Quellcode abgeglichen; sie ersetzen keine Funktionsprüfung.
+`docs/DNS-Zustandsdiagramm-DE.pdf` beschreibt den unveränderten Lebenszyklus; seine Referenzen zeigen jetzt auf `js/config.js`, `js/model.js`, `js/storage.js` und `js/app.js`. Das Zustandsdiagramm wird gemeinsam verwendet. Die zusätzlichen DTR-Diagramme liegen unter `docs/dtr/`: ein Use-Case-Diagramm, zwei Aktivitätsdiagramme und ein Sequenzdiagramm. Sammeldatei: `docs/dtr/DTR-UML-DNS-Antragportal-DE.pdf`. Die Diagramme wurden gegen den aktuellen Quellcode abgeglichen; sie ersetzen keine Funktionsprüfung.
 
 | Punkt | Einordnung / Begründung |
 | --- | --- |
 | Mindestumfang der Stories | Fünf Must und drei Should erreichen den tabellierten Umfang einer Zweiergruppe. Für dieses Einzelprojekt enthält die Rastertabelle keine eigene Mindestzahl; Lehrerbestätigung bleibt offen. Gruppengrösse bezeichnet Studierende, nicht Demoidentitäten. |
-| Should-/Could-Spezifikation | US-06 Filter/Sortierung, US-07 DNS Lookup und US-08 offene Anträge zählen sind Should. Keine Could-Zusatzfunktion eingeplant. Keine ungeprüfte Behauptung einer erreichten Should-Quote; Abnahme je AK bleibt erforderlich. |
+| Should-/Could-Spezifikation | US-06 Filter/Sortierung, US-07 DNS Lookup und US-08 offene Anträge zählen sind Should. US-09 (PDF-Export) ist als optionale Could-Erweiterung spezifiziert, nicht umgesetzt und nicht Bestandteil des aktuellen Lieferumfangs. Keine ungeprüfte Behauptung einer erreichten Should-Quote; Abnahme je AK bleibt erforderlich. |
 | Früheres Helpdesk-Konzept | Die aktuelle Umsetzung ist ein DNS-Antragportal. Frühere Helpdesk-Canvas-Aussagen sind damit nicht automatisch aktualisiert oder erfüllt. Die DTR-Unterlagen müssen konsistent abgeglichen werden. |
 | Rollen | Zwei Rollen sind umgesetzt. Anna und Ben sind zwei Personen derselben Rolle, keine zusätzliche dritte Rolle. Die separate DTR-Rollenanforderung wird dadurch nicht automatisch erfüllt. |
 | Anmeldung und Sicherheit | Bewusst lokale Simulation statt echter Anmeldung. Keine serverseitige Zugriffssicherung. |
 | DNS-Änderung | Es wird ein Antrag genehmigt, keine technische DNS-Änderung ausgeführt. Der Lookup ist eine unabhängige Leseoperation. |
 | ES-Module / Doppelklick | Architektur bleibt modular; nur die Doppelklick-Ausführung nutzt das erzeugte klassische Script. Der alternative Startweg ist ausdrücklich dokumentiert. |
-| Mockup | Ein verbindliches finales Mockup wurde für diesen Abgleich nicht nachgewiesen. Deshalb wird keine vollständige Übereinstimmung mit einem Mockup behauptet. |
+| Mockup | Ein nachträglich erstelltes Mockup liegt unter `docs/dtr/DNS-Antragportal-Mockup-DE.pdf`. Es dokumentiert den aktuellen Aufbau der Oberfläche und wurde nach der Implementierung erstellt. Ein ursprünglicher Entwurf vor der Implementierung ist in diesem Repository nicht dokumentiert. Die schematische Darstellung ist kein pixelgenauer Screenshot und kein Nachweis eines früheren Entwurfs. |
 
 Die beschriebenen Einschränkungen sind keine behaupteten Genehmigungen der Lehrperson. Die Stories, der genehmigte Projektumfang und die übrigen DTR-Diagramme sind vor Abgabe abzugleichen.
 
@@ -261,7 +261,7 @@ Keine
 
 «Ja» bedeutet: mit dem aktuellen Code bzw. dem genannten Nachweis belegt. «Nein» bedeutet: noch nicht vollständig überprüft oder ein vorgeschriebener Nachweis fehlt; es bedeutet nicht zwingend einen nachgewiesenen Programmfehler. Diese konservative Selbsteinschätzung ersetzt die Bewertung durch die Lehrperson nicht.
 
-Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Browseraudits und manuelle Nachweise von Madalina werden getrennt ausgewiesen. Am 8. Dezember 2026 wurden die gelieferten Bilder unverändert integriert, nicht sämtliche Tests neu ausgeführt. Originalzuordnung und Prüfsummen: `docs/nachweise/manuelle-tests-index.json`; Erläuterungen und Bilder: `docs/Testprotokoll-DNS-Antragportal-DE.pdf` .
+Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Browseraudits und manuelle Nachweise von Madalina werden getrennt ausgewiesen. Am 8. Dezember 2026 wurden die gelieferten Bilder unverändert integriert, nicht sämtliche Tests neu ausgeführt. Originalzuordnung und Prüfsummen: `docs/nachweise/manuelle-tests-index.json`; Erläuterungen und Bilder: `docs/Testprotokoll-DNS-Antragportal-DE.pdf`.
 
 | ID | Anforderung | Erfüllt | Nachweis / offene Arbeit |
 | --- | --- | --- | --- |
