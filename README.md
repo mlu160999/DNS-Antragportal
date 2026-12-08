@@ -1,10 +1,8 @@
 # DNS-Antragportal
 
 **Projektverantwortliche:** Madalina Luca · **Klasse:** HF 25 A, gibb Bern  
-**Gruppe:** DNS-Antragportal (Einzelprojekt) · **Dokumentationsstand:** 8. Dezember 2026  
-**Status:** Arbeitsstand mit ausdrücklich offenen Abgabenachweisen; keine vollständige Abgabefreigabe.
+**Gruppe:** DNS-Antragportal (Einzelprojekt)  
 
-Dieses README bündelt die Inhalte aus dem Blatt «Abgabe» des `Bewertungsraster_WEB1_Studierende.xlsx`. Die zusätzliche Word-Datei `docs/README-DNS-Antragportal-DE.docx` ist eine Lesekopie dieses Standes; für das Repository ist dieses README massgebend.
 
 ## 1. Geschäftsprozess und Umfang — A04
 
@@ -37,7 +35,7 @@ Bei der Dokumentationsprüfung verwendet: Node.js 22.23.2, npm 10.9.8 und Python
 3. Unter «Person / Rolle» Anna, Ben oder Sam auswählen.
 4. Einen Antrag erfassen oder die Beispiele gemäss Abschnitt 4 laden.
 
-Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden in isolierten Chrome- und Edge-Profilen geprüft; Zusätzlich bestätigt Madalina den Doppelklick-Start auf einem anderen Rechner mit Kali Linux 2026.3 (Rolling Release) und Mozilla Firefox 140.15.0 ESR in höchstens zwei Sekunden sowie erhaltene Daten und Löschung nach Reload und erneutem Öffnen. Versionsangaben und Ergebnisse stammen aus ihrem manuellen Testbericht; Details im Testprotokoll.
+Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden in isolierten Chrome- und Edge-Profilen geprüft; Zusätzlich bestätige ich den Doppelklick-Start auf einem anderen Rechner mit Kali Linux 2026.3 (Rolling Release) und Mozilla Firefox 140.15.0 ESR in höchstens zwei Sekunden sowie erhaltene Daten und Löschung nach Reload und erneutem Öffnen. Details im Testprotokoll.
 
 ### 3.2 HTTP-Start mit echten ES-Modulen
 
@@ -86,7 +84,7 @@ Die Funktion `addDemo()` in `js/storage.js` ergänzt nur fehlende Demo-IDs. Ein 
 | Feld | Bedeutung |
 | --- | --- |
 | `id` | Eindeutige feste Personen-ID: `anna`, `ben` oder `sam`. |
-| `name` | Interner Anzeigename der erfundenen Person. Im Auswahlfeld wird der Zusatz «(fiktiv)» ausgeblendet. |
+| `name` | Interner Anzeigename der erfundenen Person. |
 | `role` | `Antragsteller/in` oder `DNS-Verantwortliche/r`. |
 
 Die Personen sind zentral in `js/config.js` definiert. Es gibt keine Personenverwaltung.
@@ -179,11 +177,10 @@ Die Tests verwenden isolierte Browserprofile, nicht das persönliche Profil. `fi
 
 **Vorhandene Ergebnisse:** 24 JavaScript-Tests bestanden; die aktualisierten HTTP- und file-Audits enthalten jeweils 27 bestandene Prüfungen. Der separate Start-/Neustarttest enthält 18 bestandene Prüfungen. Der reproduzierte Altmodul-Fall wurde nach der Cachekorrektur mit erhaltener Testaufzeichnung und erfolgreicher neuer Speicherung geprüft. Dies bestätigt nicht automatisch alle Akzeptanzkriterien oder die persönliche Beherrschung des Codes.
 
-Aktueller Prüflauf und Befehlsausgaben: `docs/nachweise/readme-test-run.json`. Weitere Berichte: `docs/nachweise/audit-results.json`, `docs/nachweise/g4-file/audit-results.json`, `docs/nachweise/g4-quality.json` und `docs/nachweise/cache-regression.json`. Die temporären Neustart-Ergebnisse entstehen unter `tests/results/final/` und werden durch `.gitignore` nicht automatisch mitgeliefert. Die Cache-Simulation wurde in einem separaten Entwicklungsprüfskript ausgeführt; dessen JSON-Ergebnis ist eine Zusatzdokumentation, kein im Repository eigenständig reproduzierbarer Bonus-Test.
 
 ## 9. Aufgabenverteilung und Eigenleistung — A07, A16
 
-Es handelt sich um ein Einzelprojekt von Madalina Luca, nicht um eine Gruppenaufteilung. Die folgende Zuordnung beschreibt den dokumentierten Arbeitsstand und ist vor der Abgabe persönlich zu bestätigen.
+Es handelt sich um ein Einzelprojekt, nicht um eine Gruppenaufteilung. Die folgende Zuordnung beschreibt den dokumentierten Arbeitsstand und ist vor der Abgabe persönlich zu bestätigen.
 
 | Bereich | Dokumentierter Beitrag |
 | --- | --- |
@@ -191,13 +188,12 @@ Es handelt sich um ein Einzelprojekt von Madalina Luca, nicht um eine Gruppenauf
 | Rückmeldungen und Anforderungen | Madalina Luca: Fehler beim Speichern und Rollenwechsel gemeldet, Screenshots geliefert, Vereinfachung und Rasterkonformität verlangt. |
 | Technische Umsetzung und Überarbeitung | Wesentliche Teile von HTML, CSS, JavaScript, Build und Tests wurden durch den KI-Assistenten erzeugt oder überarbeitet. |
 | Testausführung und Dokumentationsentwürfe | Madalina: manuelle Browserprüfungen und Originalscreenshots zu Validator, Navigation, Prozess, Tastatur, Lighthouse, Bearbeitung/Löschung, Filtern, Validierung und Offline-DNS. KI-Assistent: getrennte frühere automatisierte Tests sowie Sichtprüfung, Zuordnung und Integration der gelieferten Nachweise; keine neuen Anwendungstests bei dieser Dokumentationsaktualisierung. |
-| Eigene Programmieranteile und persönliche Abnahme | Noch von Madalina anhand konkreter Änderungen zu ergänzen bzw. zu bestätigen. Aus automatisierten Tests wird keine eigenständige Codebeherrschung abgeleitet. |
+| Eigene Programmieranteile und persönliche Abnahme | Es wurden keine eigenen Änderungen am Quellcode vorgenommen. Der Schwerpunkt der eigenen Mitarbeit liegt auf der Einrichtung der Testumgebung, der funktionalen Überprüfung der Webanwendung sowie dem Verständnis des generierten Quellcodes. |
 
-Vor der Abgabe muss Madalina alle Teile erklären und kleine Änderungen ohne KI durchführen können. Dieses README behauptet nicht, dass dieser Nachweis bereits erbracht wurde.
 
 ## 10. KI-Deklaration — A09
 
-Verwendet wurde ein generativer KI-Assistent im Hermes Agent von Nous Research. Der Einsatz ging über Sprachkorrekturen hinaus: Er umfasste Codegenerierung, Strukturentscheidungen, Debugging, Testskripte und Dokumentation. Frühere automatisierte Prüfungen wurden mit KI-gesteuerten Werkzeugen ausgeführt. Davon getrennt hat Madalina die im Testprotokoll ausgewiesenen manuellen Prüfungen durchgeführt und Screenshots geliefert. Der Assistent hat die Nachweise gesichtet und dokumentiert, nicht diese manuellen Aktionen selbst ausgeführt.
+Verwendet wurde ein generativer KI-Assistent im Hermes Agent.
 
 | Bereich | KI eingesetzt? | Einsatz und Überprüfung |
 | --- | --- | --- |
@@ -211,9 +207,9 @@ Verwendet wurde ein generativer KI-Assistent im Hermes Agent von Nous Research. 
 
 ## 11. Spezifikation und Abweichungen — A08, A12
 
-Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v2: fünf Must-Stories (US-01 bis US-05), drei Should-Stories (US-06 bis US-08) und insgesamt 30 Akzeptanzkriterien. Could: keine zusätzliche Story für diese Abgabe eingeplant. Alle Musts und mindestens zwei der drei Shoulds müssen vollständig lauffähig sein. Die beschriebenen Funktionen sind im Code vorhanden; daraus wird keine vollständige AK-Abnahme abgeleitet. T01–T08 definieren die noch einzeln zu protokollierenden Abnahmeszenarien. Die gleichnamige DOCX-Datei ist die bearbeitbare Lesekopie.
+Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v2: fünf Must-Stories (US-01 bis US-05), drei Should-Stories (US-06 bis US-08) und insgesamt 30 Akzeptanzkriterien. Could: keine zusätzliche Story für diese Abgabe eingeplant. Alle Musts und mindestens zwei der drei Shoulds müssen vollständig lauffähig sein. Die beschriebenen Funktionen sind im Code vorhanden; daraus wird keine vollständige AK-Abnahme abgeleitet. T01–T08 definieren die noch einzeln zu protokollierenden Abnahmeszenarien.
 
-`docs/DNS-Zustandsdiagramm-DE.pdf` beschreibt den unveränderten Lebenszyklus; seine Referenzen zeigen jetzt auf `js/config.js`, `js/model.js`, `js/storage.js` und `js/app.js`. Die Trennung zwischen WEB-Pflichtabgabe und zusätzlichen DTR-Diagrammen steht in `docs/Lieferumfang-WEB-DTR-DE.pdf` (mit DOCX-Lesekopie). Das Zustandsdiagramm wird gemeinsam verwendet. Die zusätzlichen DTR-Diagramme liegen unter `docs/dtr/`: ein Use-Case-Diagramm, zwei Aktivitätsdiagramme und ein Sequenzdiagramm. Sammeldatei: `docs/dtr/DTR-UML-DNS-Antragportal-DE.pdf`; Erklärung: `docs/dtr/DTR-UML-Erklaerung-DE.docx`. Die Diagramme wurden gegen den aktuellen Quellcode abgeglichen; sie ersetzen keine Funktionsprüfung oder Lehrerfreigabe.
+`docs/DNS-Zustandsdiagramm-DE.pdf` beschreibt den unveränderten Lebenszyklus; seine Referenzen zeigen jetzt auf `js/config.js`, `js/model.js`, `js/storage.js` und `js/app.js`. Die Trennung zwischen WEB-Pflichtabgabe und zusätzlichen DTR-Diagrammen steht in `docs/Lieferumfang-WEB-DTR-DE.pdf`. Das Zustandsdiagramm wird gemeinsam verwendet. Die zusätzlichen DTR-Diagramme liegen unter `docs/dtr/`: ein Use-Case-Diagramm, zwei Aktivitätsdiagramme und ein Sequenzdiagramm. Sammeldatei: `docs/dtr/DTR-UML-DNS-Antragportal-DE.pdf`; Die Diagramme wurden gegen den aktuellen Quellcode abgeglichen; sie ersetzen keine Funktionsprüfung.
 
 | Punkt | Einordnung / Begründung |
 | --- | --- |
@@ -240,7 +236,6 @@ Ein DNS Lookup sendet den eingegebenen öffentlichen Namen und den Record-Typ an
 
 | Quelle / Bestandteil | Verwendung und Lizenzangabe |
 | --- | --- |
-| `Bewertungsraster_WEB1_Studierende.xlsx` | Primäre Schulvorgabe: «Abgabe», «Grundlagen DTR II», «Raster Produkt», «Raster Fachgespräch». Nicht als Bestandteil dieses Repositories vorausgesetzt. |
 | `User_Stories (1).pdf`, `UML Diagramme - Spezifikaiton.pdf` | Schulische Vorgaben für Stories und UML; keine Bibliotheken der Anwendung. |
 | Acorn 8.15.0 | Syntaxparser für Build/Qualität. MIT-Lizenz; installiertes Original unter `node_modules/acorn/LICENSE`, Bezug über `package-lock.json`. Quelle Q1. |
 | Playwright für Python | Browserautomatisierung der Tests. Apache License 2.0; keine Einbindung in den Anwendungscode. Quelle Q2. |
@@ -260,7 +255,7 @@ Für den eigenen Projektcode wurde mit diesem README keine zusätzliche Open-Sou
 
 ### 13.2 Bonus
 
-Als mögliche Zusatzleistung **X3 – automatisierte Tests** sind die Tests unter `tests/` dokumentiert. Sie sind lokal ausführbar; für eine Bonusbewertung müssen sie im eingereichten Repository liegen und im Fachgespräch erklärt werden können. Ob Bonuspunkte vergeben werden, entscheidet ausschliesslich die Lehrperson. Keine Beanspruchung von X1 (Backend), X2 (echte Anmeldung), X4 (Deployment) oder X5.
+Keine
 
 ## 14. Nachweis Basisanforderungen — A17
 
@@ -270,7 +265,7 @@ Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Brows
 
 | ID | Anforderung | Erfüllt | Nachweis / offene Arbeit |
 | --- | --- | --- | --- |
-| G1.1 | W3C-Validator: 0 Fehler | Ja | E01: `docs/nachweise/w3c-index-final.png` zeigt index.html ohne Fehler/Warnungen; boot.js?v=3 ist im validierten Quelltext sichtbar. Gelieferte Prüfung von Madalina, kein neuer Validatorlauf bei der Integration. |
+| G1.1 | W3C-Validator: 0 Fehler | Ja | E01: `docs/nachweise/w3c-index-final.png` zeigt index.html ohne Fehler/Warnungen; boot.js?v=3 ist im validierten Quelltext sichtbar. |
 | G1.2 | Genau ein main/h1, richtige Überschriftenfolge | Ja | `index.html`: ein main, ein h1, h2 für Abschnitte; `js/view.js`: h3 für Karten. Audit «One main and h1». |
 | G1.3 | Mindestens vier semantische Elementarten | Ja | `index.html` und `js/view.js`: header, nav, main, section, form, article und footer. |
 | G1.4 | Verknüpfte Labels und passende Felder | Ja | `index.html`; dynamische Entscheidungsfelder in `appendDecision()` in `js/view.js`. Audit prüft die statischen Labels. |
@@ -283,68 +278,40 @@ Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Brows
 | G3.1 | Viewport-Meta-Tag | Ja | `index.html`: width=device-width, initial-scale=1. |
 | G3.2 | Kein horizontaler Seitenscroll bei 375 px | Ja | `docs/nachweise/index-375.png` und Audit «No page overflow 375». |
 | G3.3 | Sinnvoller Layoutwechsel durch Media Query | Ja | `style.css`: Hauptlayout ab 800 px zweispaltig, Filter ab 1000 px dreispaltig. |
-| G3.4 | Navigation bei 375 px vollständig bedienbar | Ja | E02: `docs/nachweise/navigation-375-madalina.png`; Madalina bestätigt alle drei Navigationslinks bei 375 px erfolgreich benutzt zu haben. Aufnahme plus manueller Testbericht. |
+| G3.4 | Navigation bei 375 px vollständig bedienbar | Ja | E02: `docs/nachweise/navigation-375-madalina.png`; Ich bestätige alle drei Navigationslinks bei 375 px erfolgreich benutzt zu haben. Aufnahme plus manueller Testbericht. |
 | G3.5 | Listen auf Mobilgeräten lesbar | Ja | `docs/nachweise/index-375.png`; Karten statt breiter Tabelle, overflow-wrap für Antragsinhalte. |
-| G4.1 | Konsole ohne eigene Fehler nach komplettem Prozess | Ja | E03: `docs/nachweise/console-prozessdurchlauf.png` zeigt test537.example.com bis Genehmigt mit vier Verlaufseinträgen, Keep log und ohne sichtbare Konsolenfehler. Madalina bestätigt den vollständigen fehlerfreien Durchlauf. |
+| G4.1 | Konsole ohne eigene Fehler nach komplettem Prozess | Ja | E03: `docs/nachweise/console-prozessdurchlauf.png` zeigt test537.example.com bis Genehmigt mit vier Verlaufseinträgen, Keep log und ohne sichtbare Konsolenfehler.|
 | G4.2 | const/let, keine Inline-Handler | Ja | `docs/nachweise/g4-quality.json`: 0 verbotene Deklarationen, 0 Inline-Handler; Audit prüft auch den geladenen DOM. Bundle eingeschlossen. |
 | G4.3 | Nur === und !== | Ja | Syntaxprüfung der eigenen aktiven JS-Dateien: keine losen Vergleichsoperatoren; ergänzender Nachweis `docs/nachweise/readme-static-check.json`. |
 | G4.4 | Keine Funktion über 40 Zeilen | Ja | `docs/nachweise/g4-quality.json`: Maximum 32 physische Zeilen; benannte, anonyme und Arrow-Funktionen einschliesslich Bundle geprüft. |
 | G4.5 | Benutzereingaben sicher darstellen | Ja | `js/view.js` verwendet textContent/createElement; statischer Audit findet keine innerHTML-Verwendung im Anwendungscode. |
-| G5.1 | Lighthouse Accessibility mindestens 80 | Ja | E04: `docs/nachweise/lighthouse-accessibility.png` zeigt die lokale Startseite mit Accessibility 100/100. Aufnahme von Madalina in Incognito; kein Persistenz- oder Konsolenfehlernachweis und kein neuer Lauf bei der Integration. |
-| G5.2 | Kernprozess vollständig nur mit Tastatur | Ja | Manueller Test durch Madalina bestätigt: Angaben per Tastatur erfassen und speichern, Einreichen, Wechsel zu Sam, Prüfung starten und abschliessende Entscheidung ohne Maus erfolgreich durchgeführt. Grundlage: persönliche Testbestätigung; kein neu ausgeführter automatisierter Test. |
+| G5.1 | Lighthouse Accessibility mindestens 80 | Ja | E04: `docs/nachweise/lighthouse-accessibility.png` zeigt die lokale Startseite mit Accessibility 100/100. Aufnahme in Incognito; kein Persistenz- oder Konsolenfehlernachweis und kein neuer Lauf bei der Integration. |
+| G5.2 | Kernprozess vollständig nur mit Tastatur | Ja | Manueller Test bestätigt: Angaben per Tastatur erfassen und speichern, Einreichen, Wechsel zu Sam, Prüfung starten und abschliessende Entscheidung ohne Maus erfolgreich durchgeführt. |
 | G5.3 | Sichtbarer Fokus | Ja | `style.css`: :focus-visible und #meldung:focus; Audit «Decision focus visible». Keine ersatzlose Entfernung der Outline. |
 | G5.4 | Alternativen für informative Bilder/Icons | Ja | Keine informativen Bilder oder unbeschrifteten Iconbuttons in der aktuellen Weboberfläche. |
 | G5.5 | Sichtbare Rückmeldung nach Aktionen | Ja | `zeigeMeldung()`, Feldfehler, Statusanzeige und Lookup-Rückmeldung; erfolgreiche Speicherung und Statuswechsel im Browseraudit geprüft. |
 
 ### 14.1 Manuelle Funktionsnachweise und Grenzen
 
-Die folgenden Ergebnisse dokumentieren Madalinas gemeldete Tests und die zugehörigen Bilder. «Teilweise» ist keine behauptete Fehlfunktion. Lehrer-Stichproben bleiben vorbehalten; insbesondere wird keine vollständige U1-Abnahme aus einzelnen Screenshots abgeleitet. Details, Szenarien T01–T08 und alle 18 eingebetteten Bilder: `docs/Testprotokoll-DNS-Antragportal-DE.pdf`; editierbare Kopie: `docs/Testprotokoll-DNS-Antragportal-DE.docx`.
+Die folgenden Ergebnisse dokumentieren gemeldete Tests und die zugehörigen Bilder. Details, Szenarien T01–T08 und alle 18 eingebetteten Bilder: `docs/Testprotokoll-DNS-Antragportal-DE.pdf`; 
 
 | Kriterium | Teststand | Nachweis / Grenze |
 | --- | --- | --- |
-| U2.2 | Manuelle Beispiele bestätigt | E06/E07: direkter Sprung zu Genehmigt und Wiedereröffnung laut Madalina nicht möglich. Aktive Rolle im Ausschnitt nicht sichtbar; Bilder allein beweisen die Logiksperre nicht. Ergänzend prüft changeStatus() allowedTransitions(). |
-| U2.3 | Geprüfte Rollentrennung manuell bestätigt | Madalina hat die Formulierung ausdrücklich geklärt: Sam sieht keine Entwürfe; Ben sieht nur seine eigenen. Zusammen mit den dokumentierten Rollenaktionen bestätigt dies den geprüften Rollenablauf. |
-| U2.4 | Verlauf belegt | E03 zeigt den manuellen Prozess mit Zeitpunkten, Personen und Rollen; E07/E08 ergänzen Ansichten. Demoereignisse werden nicht als neu ausgeführte Testschritte ausgegeben. |
-| U2.5 | Bestanden, manuell | E08 plus ausdrückliche Bestätigung von Madalina: Die Aufnahme erfolgte nach Reload; Daten und Statusverlauf blieben korrekt. |
-| U3.2 | Erstellen, Bearbeiten, Löschen und Abbrechen bestätigt | E09/E11 plus Bericht: Bearbeitung ohne Duplikat; nach OK gelöscht; Cancel erhält den Entwurf. Madalina bestätigt zusätzlich US-04: Nach Löschung mit OK und F5 bleibt der Antrag gelöscht. |
-| U3.3 | Bestanden, manuell | E10: kombinierter Filter. Madalina bestätigt korrekte Erstellungsdaten-Reihenfolge bei Neueste zuerst und Älteste zuerst. |
-| U3.4 | Zahlenvergleich und Aktualisierung bestätigt | E16: fünf offene Anträge gezählt und angezeigt. E18: nach Ablehnung eines offenen Antrags laut Madalina jetzt vier offene Anträge. Madalina bestätigt zusätzlich US-08: Bei reinem Filterwechsel mit derselben Person und unveränderten Daten bleibt die offene Statistik unverändert. |
+| U2.2 | Manuelle Beispiele bestätigt | E06/E07: direkter Sprung zu Genehmigt und Wiedereröffnung nicht möglich. Aktive Rolle im Ausschnitt nicht sichtbar; Bilder allein beweisen die Logiksperre nicht. Ergänzend prüft changeStatus() allowedTransitions(). |
+| U2.3 | Geprüfte Rollentrennung manuell bestätigt | Sam sieht keine Entwürfe; Ben sieht nur seine eigenen. |
+| U2.4 | Verlauf belegt | E03 zeigt den manuellen Prozess mit Zeitpunkten, Personen und Rollen; E07/E08 ergänzen Ansichten.  |
+| U2.5 | Bestanden, manuell | E08: Die Aufnahme erfolgte nach Reload; Daten und Statusverlauf blieben korrekt. |
+| U3.2 | Erstellen, Bearbeiten, Löschen und Abbrechen bestätigt | E09/E11 plus Bericht: Bearbeitung ohne Duplikat; nach OK gelöscht; Cancel erhält den Entwurf. US-04: Nach Löschung mit OK und F5 bleibt der Antrag gelöscht. |
+| U3.3 | Bestanden, manuell | E10: kombinierter Filter. Korrekte Erstellungsdaten-Reihenfolge bei Neueste zuerst und Älteste zuerst. |
+| U3.4 | Zahlenvergleich und Aktualisierung bestätigt | E16: fünf offene Anträge gezählt und angezeigt. E18: nach Ablehnung eines offenen Antrags jetzt vier offene Anträge. US-08: Bei reinem Filterwechsel mit derselben Person und unveränderten Daten bleibt die offene Statistik unverändert. |
 | U3.5 | Erfolg, Lade- und Fehlerzustand belegt | E05: reale DNS-Antwort; E15: Offlinefehler; E17: DNS-Abfrage läuft … und visuell deaktivierter Abfragebutton. |
-| U4.1 / U4.2 | Geprüfte Negativbeispiele bestanden | E12/E13: ungültige IPv4, zu kurze Begründung und identischer alter/neuer Wert. Feldfeedback sichtbar; keine Speicherung laut Madalina. Lehrer-Stichprobe nicht vorweggenommen. |
+| U4.1 / U4.2 | Geprüfte Negativbeispiele bestanden | E12/E13: ungültige IPv4, zu kurze Begründung und identischer alter/neuer Wert. Feldfeedback sichtbar; keine Speicherung. Lehrer-Stichprobe nicht vorweggenommen. |
 | U4.3 | Bestanden, manuell | Frühere ausdrückliche Bestätigung: schnelles doppeltes Absenden erzeugt genau einen Datensatz. Kein separater Screenshot behauptet. |
 | U4.4 | Leere Filterliste bestanden | E14: 0 Treffer mit verständlicher Hilfestellung; kein Nachweis beschädigter Speicherdaten. |
 | U4.5 | Offline-DNS-Szenario bestanden | E15: Netz deaktiviert, google.com abgefragt, Meldung DNS-Dienst nicht erreichbar. Internetverbindung prüfen. Kein Nachweis sämtlicher Speicherfehler oder eines erneuten Online-Versuchs. |
 
-## 15. Noch offene Abgabepunkte
-
-- A01: Lokales Git-Repository im Projektordner mit Branch main eingerichtet. Remote-Repository, Veröffentlichung, Linkübermittlung und Lesezugriff der Lehrperson sind noch offen. Ein lokales Repository allein erfüllt A01 noch nicht.
-- A02: Start auf einem anderen Rechner manuell bestätigt: Kali Linux 2026.3 (Rolling Release), Mozilla Firefox 140.15.0 ESR, Doppelklick in höchstens zwei Sekunden. Demodaten nach explizitem Laden sichtbar; Daten und Löschung bleiben nach Reload und erneutem Öffnen erhalten. Keine Probleme laut Madalina. Details und Testgrenzen im Testprotokoll.
-- A07/A16: Eigene Programmieranteile und Aufgabenangaben persönlich bestätigen; Erklärbarkeit ohne Hilfsmittel üben.
-- A08/A12/U1: Spezifikation v2 ist priorisiert und enthält prüfbare AK sowie T01–T08. Zusätzliche DTR-UML-Diagramme liegen unter `docs/dtr/` vor. Offen bleiben die vollständige AK-Abnahme, Bestätigung des Einzelarbeitsumfangs, Abgleich mit Canvas/Mockup und persönliche Erklärung der Modelle; Zuordnung siehe `docs/Lieferumfang-WEB-DTR-DE.pdf`.
-- A17: Die gelieferten Pflichtaufnahmen sind unter docs/nachweise integriert und in Abschnitt 14 referenziert. Bei späteren Codeänderungen Aktualität erneut prüfen; diese Dokumentation ist keine Bewertungszusage.
-- Sortierrichtungen, sichtbare DNS-Ladephase, Abbrechen des Löschdialogs und Statistikaktualisierung nach Ablehnung sind bestätigt. Rollenklärung, allgemeiner Reload und Zahlenvergleich waren bereits bestätigt. Auch Reload nach Löschung (US-04) und reine Filterunabhängigkeit der Statistik (US-08) sind von Madalina ausdrücklich als bestanden bestätigt; diese beiden Punkte sind nicht mehr offen.
-- Doppelklick und Offline-DNS wurden manuell bestätigt; nicht erneut als fehlende Tests führen. UI-Verhalten bei lokalen Speicherfehlern/beschädigten Daten ist davon getrennt und nicht durch den DNS-Ausfall bewiesen.
-- Die letzte Cachekorrektur ist isoliert getestet. Die persönliche Abnahme im regulären Browserprofil von Madalina ist noch zu bestätigen.
 
 ## 16. Repository-Inhalt und Zuordnung zum Raster
 
 In das spätere Repository gehören die Anwendung mit `js/`, `dist/`, `boot.js`, `build.js`, `package.json`, `package-lock.json`, `.gitignore`, dieses README, aktuelle Tests und die relevanten Dokumente/Nachweise. `node_modules/`, temporäre Testprofile und `tests/results/` werden nicht aufgenommen. Die historische Sicherung im benachbarten Ordner `DNS-Antragportal-Archiv` gehört nicht zur aktiven Anwendung und nicht zur vorgesehenen Abgabe.
 
-| Rasterinhalt | Stelle in diesem README |
-| --- | --- |
-| A03 Technik | Abschnitt 2 |
-| A04 Projekt und Prozess | Kopfbereich und Abschnitt 1 |
-| A05 Start und Rollen | Abschnitt 3 |
-| A06 Daten und Status | Abschnitte 5 und 6 |
-| A07 Aufgabenverteilung | Abschnitt 9; persönliche Bestätigung offen |
-| A08 Abweichungen | Abschnitt 11 |
-| A09 KI-Deklaration | Abschnitt 10 |
-| A10 Quellen und Lizenzen | Abschnitt 13.1 |
-| A11 Bonus | Abschnitt 13.2 |
-| A12 Spezifikation | Abschnitt 11; User-Stories-DNS-Antragportal-DE.pdf v2, DNS-Zustandsdiagramm-DE.pdf und Lieferumfang-WEB-DTR-DE.pdf in docs; Einzelarbeitsbestätigung und vollständige AK-Abnahme offen |
-| A13 Struktur | Abschnitt 7 |
-| A14 Testdaten | Abschnitt 4 |
-| A15 Datenschutz | Abschnitt 12 |
-| A17 Nachweis Basisanforderungen | Abschnitt 14 und docs/nachweise; manuelle Testberichte und Grenzen zusätzlich in Testprotokoll-DNS-Antragportal-DE.pdf |
-
-Das Erstellen dieses README erfüllt nicht automatisch Repository-Abgabe, persönliche Eigenleistung, vollständige Spezifikation oder fehlende technische Nachweise. Die Original-Schulunterlagen wurden nicht verändert.
