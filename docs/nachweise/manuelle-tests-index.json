@@ -113,7 +113,7 @@
       "file": "docs/nachweise/u3-loeschbestaetigung.png",
       "criterion": "U3.2",
       "title": "Bearbeitung und Löschdialog",
-      "caption": "Bestätigungsdialog zum endgültigen Löschen eines eigenen Entwurfs, darunter demo-6 mit geänderter Begründung. Madalina bestätigt: Bearbeitung gespeichert ohne Duplikat; nach OK wird gelöscht. Abbrechen ist zusätzlich durch Madalinas manuellen Bericht bestätigt; Reload nach Löschung ist durch dieses Bild nicht belegt.",
+      "caption": "Bestätigungsdialog zum endgültigen Löschen eines eigenen Entwurfs, darunter demo-6 mit geänderter Begründung. Madalina bestätigt: Bearbeitung gespeichert ohne Duplikat; nach OK wird gelöscht. Abbrechen ist zusätzlich durch Madalinas manuellen Bericht bestätigt; Reload nach Löschung ist zusätzlich durch Madalinas ausdrücklichen manuellen Testbericht bestätigt, nicht durch dieses Bild allein.",
       "sha256": "fdd425bd84b4c082b1bb4cc6149ebfb6d426ba3b0c48cc5578bf812341db7901",
       "dimensions": [
         811,
@@ -204,7 +204,7 @@
       "file": "docs/nachweise/u3-offene-statistik-abgleich.png",
       "criterion": "U3.4",
       "title": "Offene Anträge – manueller Zahlenvergleich",
-      "caption": "Madalina hat fünf sichtbare Anträge in Eingereicht oder In Prüfung gezählt. Die Anwendung zeigt Offene sichtbare Anträge (ohne Listenfilter): 5 und Angezeigte Anträge: 10. Der Zahlenvergleich stimmt für den geprüften Datenstand. Die Personenauswahl ist im Ausschnitt nicht sichtbar. Zusätzliche US-08-Prüfungen nach Entscheidung und Filterwechsel werden damit nicht als ausgeführt behauptet.",
+      "caption": "Madalina hat fünf sichtbare Anträge in Eingereicht oder In Prüfung gezählt. Die Anwendung zeigt Offene sichtbare Anträge (ohne Listenfilter): 5 und Angezeigte Anträge: 10. Der Zahlenvergleich stimmt für den geprüften Datenstand. Die Personenauswahl ist im Ausschnitt nicht sichtbar. Entscheidungsaktualisierung und Filterunabhängigkeit sind durch zusätzliche manuelle Berichte von Madalina bestätigt, nicht durch dieses Bild allein.",
       "sha256": "aba70bab3409e586c69f7ab2e7e261911144a056091ae2ed40ef32696d79be54",
       "dimensions": [
         525,
@@ -230,7 +230,7 @@
       "file": "docs/nachweise/us08-statistik-nach-ablehnung.png",
       "criterion": "U3.4 / US-08",
       "title": "Statistik nach Ablehnung",
-      "caption": "Madalina berichtet, einen offenen Antrag abgelehnt zu haben. Danach zeigt die Aufnahme vier offene sichtbare Anträge; beim vorherigen Zahlenvergleich E16 waren es fünf. Der Statusfilter steht auf In Prüfung. Die zusätzliche Unabhängigkeit bei reinem Filterwechsel wird nicht allein aus verschiedenen Datenständen abgeleitet.",
+      "caption": "Madalina berichtet, einen offenen Antrag abgelehnt zu haben. Danach zeigt die Aufnahme vier offene sichtbare Anträge; beim vorherigen Zahlenvergleich E16 waren es fünf. Der Statusfilter steht auf In Prüfung. Die Filterunabhängigkeit wurde zusätzlich von Madalina ausdrücklich manuell bestätigt; sie wird nicht allein aus diesen Bildern abgeleitet.",
       "sha256": "088bc7817e45f2ead826d66f3fb8769c137326e0afb0a70b5f60e4ad5ff65105",
       "dimensions": [
         378,
@@ -297,7 +297,7 @@
       "criterion": "U3.2",
       "status": "Erstellen/Bearbeiten/Löschen und Abbrechen bestätigt",
       "evidence": "E09, E11; manuelle Bestätigung",
-      "assessment": "Bearbeitung ohne Duplikat, Löschung nach OK und nun auch Cancel bestätigt: Bei Abbrechen bleibt die Ciorna bzw. der Entwurf erhalten. Reload nach bestätigter Löschung ist ein gesonderter noch nicht ausdrücklich berichteter US-04-AK."
+      "assessment": "Bearbeitung ohne Duplikat, Löschung nach OK und nun auch Cancel bestätigt: Bei Abbrechen bleibt die Ciorna bzw. der Entwurf erhalten. Madalina bestätigt ausdrücklich: Nach Löschung mit OK und F5 bleibt der Antrag gelöscht (US-04)."
     },
     {
       "criterion": "U3.3",
@@ -309,7 +309,7 @@
       "criterion": "U3.4",
       "status": "Zahlenvergleich und Aktualisierung bestätigt",
       "evidence": "E16, E18; manueller Bericht",
-      "assessment": "Zuvor fünf offene Fälle gezählt und angezeigt. Nach Ablehnung eines offenen Antrags laut Madalina nun vier offene Fälle angezeigt. Aktualisierung nach Entscheidung bestätigt. Reiner Filterwechsel bei unverändertem Datenstand bleibt als zusätzlicher US-08-AK separat."
+      "assessment": "Zuvor fünf offene Fälle gezählt und angezeigt. Nach Ablehnung eines offenen Antrags laut Madalina nun vier offene Fälle angezeigt. Aktualisierung nach Entscheidung bestätigt. Madalina bestätigt ausdrücklich: Bei reinem Filterwechsel mit derselben Person und unveränderten Daten bleibt die offene Statistik unverändert (US-08)."
     },
     {
       "criterion": "U3.5",
@@ -362,5 +362,28 @@
     "js\\view.js": "eb6329a3557d817885933fd28f6ce0b4621b138d2c7ca27c382344c9c54f0d45"
   },
   "backup": "C:\\Workspace\\GIBB_CH\\Sem IV\\WEB\\DNS-Antragportal-Archiv\\nachweise-20261208-132023",
-  "lastConfirmationAt": "2026-12-08T13:44:05.801591"
+  "lastConfirmationAt": "2026-12-08T20:45:45.849266",
+  "manualConfirmations": [
+    {
+      "criteria": [
+        "US-04",
+        "US-08"
+      ],
+      "result": "Bestanden, manuell",
+      "source": "Ausdrückliche Bestätigung von Madalina im Gespräch",
+      "assessment": "Nachträgliche Testbestätigung: Madalina bestätigt ausdrücklich die bereits durchgeführten Tests US-04 (Löschen mit OK, danach F5: Antrag bleibt gelöscht) und US-08 (nur Listenfilter ändern, gleiche Person und gleiche Daten: offene Statistik bleibt unverändert). Beide Prüfungen bestanden, manuell. Keine neuen Anwendungstests durch den Assistenten und keine zusätzlichen Screenshots; das Dokumentationsdatum ist nicht das Ausführungsdatum.",
+      "documentedAt": "2026-12-08T20:19:42.382020"
+    },
+    {
+      "criteria": [
+        "A02",
+        "A14",
+        "US-04"
+      ],
+      "result": "Bestanden, manuell",
+      "source": "Testbericht von Madalina; keine zusätzliche Aufnahme",
+      "assessment": "Manueller Test auf einem anderen Rechner, durchgeführt und ausdrücklich bestätigt von Madalina: Kali Linux 2026.3 (Rolling Release), Mozilla Firefox 140.15.0 ESR (Versionsangaben laut Testbericht). Start per Doppelklick auf index.html in höchstens zwei Sekunden. Zunächst keine Antragsdaten; nach Klick auf «10 Demodatensätze ergänzen» sind die Beispieldaten sichtbar. Ein gelöschter Entwurf bleibt nach Reload gelöscht. Nach Schliessen und erneutem Öffnen der Anwendung per Doppelklick bleiben die geladenen Daten sichtbar und der gelöschte Entwurf erscheint nicht wieder. Keine Probleme gemeldet. Ergebnis: Start- und Persistenztest bestanden, manuell (A02, A14, US-04). Kein neuer automatisierter Test und kein neuer Screenshot. Die angegebene Startzeit bezeichnet das Öffnen per Doppelklick, nicht die Download- oder Installationsdauer. Ein vollständiger Entscheidungsprozess und DNS Lookup wurden in diesem Firefox-Test nicht zusätzlich bestätigt. Der genaue Test-Commit wurde nicht angegeben.",
+      "documentedAt": "2026-12-08T20:45:45.849266"
+    }
+  ]
 }

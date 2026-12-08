@@ -37,7 +37,7 @@ Bei der Dokumentationsprüfung verwendet: Node.js 22.23.2, npm 10.9.8 und Python
 3. Unter «Person / Rolle» Anna, Ben oder Sam auswählen.
 4. Einen Antrag erfassen oder die Beispiele gemäss Abschnitt 4 laden.
 
-Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden in isolierten Chrome- und Edge-Profilen geprüft; Firefox und ein anderer Rechner sind noch nicht separat bestätigt.
+Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden in isolierten Chrome- und Edge-Profilen geprüft; Zusätzlich bestätigt Madalina den Doppelklick-Start auf einem anderen Rechner mit Kali Linux 2026.3 (Rolling Release) und Mozilla Firefox 140.15.0 ESR in höchstens zwei Sekunden sowie erhaltene Daten und Löschung nach Reload und erneutem Öffnen. Versionsangaben und Ergebnisse stammen aus ihrem manuellen Testbericht; Details im Testprotokoll.
 
 ### 3.2 HTTP-Start mit echten ES-Modulen
 
@@ -306,9 +306,9 @@ Die folgenden Ergebnisse dokumentieren Madalinas gemeldete Tests und die zugehö
 | U2.3 | Geprüfte Rollentrennung manuell bestätigt | Madalina hat die Formulierung ausdrücklich geklärt: Sam sieht keine Entwürfe; Ben sieht nur seine eigenen. Zusammen mit den dokumentierten Rollenaktionen bestätigt dies den geprüften Rollenablauf. |
 | U2.4 | Verlauf belegt | E03 zeigt den manuellen Prozess mit Zeitpunkten, Personen und Rollen; E07/E08 ergänzen Ansichten. Demoereignisse werden nicht als neu ausgeführte Testschritte ausgegeben. |
 | U2.5 | Bestanden, manuell | E08 plus ausdrückliche Bestätigung von Madalina: Die Aufnahme erfolgte nach Reload; Daten und Statusverlauf blieben korrekt. |
-| U3.2 | Erstellen, Bearbeiten, Löschen und Abbrechen bestätigt | E09/E11 plus Bericht: Bearbeitung ohne Duplikat; nach OK gelöscht; Cancel erhält den Entwurf. Reload nach bestätigter Löschung bleibt als eigener US-04-AK separat. |
+| U3.2 | Erstellen, Bearbeiten, Löschen und Abbrechen bestätigt | E09/E11 plus Bericht: Bearbeitung ohne Duplikat; nach OK gelöscht; Cancel erhält den Entwurf. Madalina bestätigt zusätzlich US-04: Nach Löschung mit OK und F5 bleibt der Antrag gelöscht. |
 | U3.3 | Bestanden, manuell | E10: kombinierter Filter. Madalina bestätigt korrekte Erstellungsdaten-Reihenfolge bei Neueste zuerst und Älteste zuerst. |
-| U3.4 | Zahlenvergleich und Aktualisierung bestätigt | E16: fünf offene Anträge gezählt und angezeigt. E18: nach Ablehnung eines offenen Antrags laut Madalina jetzt vier offene Anträge. Reiner Filterwechsel bei unveränderten Daten bleibt als zusätzlicher US-08-AK separat. |
+| U3.4 | Zahlenvergleich und Aktualisierung bestätigt | E16: fünf offene Anträge gezählt und angezeigt. E18: nach Ablehnung eines offenen Antrags laut Madalina jetzt vier offene Anträge. Madalina bestätigt zusätzlich US-08: Bei reinem Filterwechsel mit derselben Person und unveränderten Daten bleibt die offene Statistik unverändert. |
 | U3.5 | Erfolg, Lade- und Fehlerzustand belegt | E05: reale DNS-Antwort; E15: Offlinefehler; E17: DNS-Abfrage läuft … und visuell deaktivierter Abfragebutton. |
 | U4.1 / U4.2 | Geprüfte Negativbeispiele bestanden | E12/E13: ungültige IPv4, zu kurze Begründung und identischer alter/neuer Wert. Feldfeedback sichtbar; keine Speicherung laut Madalina. Lehrer-Stichprobe nicht vorweggenommen. |
 | U4.3 | Bestanden, manuell | Frühere ausdrückliche Bestätigung: schnelles doppeltes Absenden erzeugt genau einen Datensatz. Kein separater Screenshot behauptet. |
@@ -318,11 +318,11 @@ Die folgenden Ergebnisse dokumentieren Madalinas gemeldete Tests und die zugehö
 ## 15. Noch offene Abgabepunkte
 
 - A01: Lokales Git-Repository im Projektordner mit Branch main eingerichtet. Remote-Repository, Veröffentlichung, Linkübermittlung und Lesezugriff der Lehrperson sind noch offen. Ein lokales Repository allein erfüllt A01 noch nicht.
-- A02: Start nach diesem README auf einem anderen Rechner innerhalb von fünf Minuten nachweisen. Lokale Tests ersetzen diesen Nachweis nicht.
+- A02: Start auf einem anderen Rechner manuell bestätigt: Kali Linux 2026.3 (Rolling Release), Mozilla Firefox 140.15.0 ESR, Doppelklick in höchstens zwei Sekunden. Demodaten nach explizitem Laden sichtbar; Daten und Löschung bleiben nach Reload und erneutem Öffnen erhalten. Keine Probleme laut Madalina. Details und Testgrenzen im Testprotokoll.
 - A07/A16: Eigene Programmieranteile und Aufgabenangaben persönlich bestätigen; Erklärbarkeit ohne Hilfsmittel üben.
 - A08/A12/U1: Spezifikation v2 ist priorisiert und enthält prüfbare AK sowie T01–T08. Zusätzliche DTR-UML-Diagramme liegen unter `docs/dtr/` vor. Offen bleiben die vollständige AK-Abnahme, Bestätigung des Einzelarbeitsumfangs, Abgleich mit Canvas/Mockup und persönliche Erklärung der Modelle; Zuordnung siehe `docs/Lieferumfang-WEB-DTR-DE.pdf`.
 - A17: Die gelieferten Pflichtaufnahmen sind unter docs/nachweise integriert und in Abschnitt 14 referenziert. Bei späteren Codeänderungen Aktualität erneut prüfen; diese Dokumentation ist keine Bewertungszusage.
-- Sortierrichtungen, sichtbare DNS-Ladephase, Abbrechen des Löschdialogs und Statistikaktualisierung nach Ablehnung sind bestätigt. Rollenklärung, allgemeiner Reload und Zahlenvergleich waren bereits bestätigt. Verbleibende einzelne Story-AK (z. B. Reload nach Löschung und reine Filterunabhängigkeit der Statistik) sind im Testprotokoll ausgewiesen.
+- Sortierrichtungen, sichtbare DNS-Ladephase, Abbrechen des Löschdialogs und Statistikaktualisierung nach Ablehnung sind bestätigt. Rollenklärung, allgemeiner Reload und Zahlenvergleich waren bereits bestätigt. Auch Reload nach Löschung (US-04) und reine Filterunabhängigkeit der Statistik (US-08) sind von Madalina ausdrücklich als bestanden bestätigt; diese beiden Punkte sind nicht mehr offen.
 - Doppelklick und Offline-DNS wurden manuell bestätigt; nicht erneut als fehlende Tests führen. UI-Verhalten bei lokalen Speicherfehlern/beschädigten Daten ist davon getrennt und nicht durch den DNS-Ausfall bewiesen.
 - Die letzte Cachekorrektur ist isoliert getestet. Die persönliche Abnahme im regulären Browserprofil von Madalina ist noch zu bestätigen.
 
