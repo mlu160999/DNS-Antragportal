@@ -35,7 +35,7 @@ Bei der Dokumentationsprüfung verwendet: Node.js 22.23.2, npm 10.9.8 und Python
 3. Unter «Person / Rolle» Anna, Ben oder Sam auswählen.
 4. Einen Antrag erfassen oder die Beispiele gemäss Abschnitt 4 laden.
 
-Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden in isolierten Chrome- und Edge-Profilen geprüft; Zusätzlich bestätige ich den Doppelklick-Start auf einem anderen Rechner mit Kali Linux 2026.3 (Rolling Release) und Mozilla Firefox 140.15.0 ESR in höchstens zwei Sekunden sowie erhaltene Daten und Löschung nach Reload und erneutem Öffnen. Details im Testprotokoll.
+Für diesen Startweg sind weder Python noch Node.js/npm nötig. Das Bundle ist bereits enthalten. Doppelklick und vollständiger Browserneustart wurden in isolierten Chrome, Edge-Profilen und Mozilla geprüft; Zusätzlich bestätige ich den Doppelklick-Start auf einem anderen Rechner mit Kali Linux 2026.3 (Rolling Release) und Mozilla Firefox 140.15.0 ESR,in höchstens zwei Sekunden hat sich den App geoffnet. Details im Testprotokoll.
 
 ### 3.2 HTTP-Start mit echten ES-Modulen
 
@@ -144,7 +144,7 @@ Zustandsdiagramm: `docs/DNS-Zustandsdiagramm-DE.pdf`; bearbeitbare Diagrammquell
 | `js/app.js` | Ereignisse und Anwendungszustand koordinieren; ruft Fachlogik, Speicherung, API und Darstellung auf. |
 | `build.js`, `dist/app.bundle.js` | Buildwerkzeug und erzeugte Doppelklick-Version; Bundle nicht manuell bearbeiten. |
 | `tests/` | Fachlogik-, Build-, Qualitäts- und Browsertests. |
-| `docs/` | Spezifikation, UML, Lesekopie dieses README und Nachweise. |
+| `docs/` | Spezifikation, UML, README und Nachweise. |
 | `package.json`, `package-lock.json` | Befehle und festgelegte Entwicklungsabhängigkeit. |
 | `.gitignore` | Schliesst installierte Pakete, temporäre Testergebnisse und alte Backups aus. |
 
@@ -209,7 +209,7 @@ Verwendet wurde ein generativer KI-Assistent im Hermes Agent.
 
 Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v2: fünf Must-Stories (US-01 bis US-05), drei Should-Stories (US-06 bis US-08) und insgesamt 30 Akzeptanzkriterien. Could: keine zusätzliche Story für diese Abgabe eingeplant. Alle Musts und mindestens zwei der drei Shoulds müssen vollständig lauffähig sein. Die beschriebenen Funktionen sind im Code vorhanden; daraus wird keine vollständige AK-Abnahme abgeleitet. T01–T08 definieren die noch einzeln zu protokollierenden Abnahmeszenarien.
 
-`docs/DNS-Zustandsdiagramm-DE.pdf` beschreibt den unveränderten Lebenszyklus; seine Referenzen zeigen jetzt auf `js/config.js`, `js/model.js`, `js/storage.js` und `js/app.js`. Die Trennung zwischen WEB-Pflichtabgabe und zusätzlichen DTR-Diagrammen steht in `docs/Lieferumfang-WEB-DTR-DE.pdf`. Das Zustandsdiagramm wird gemeinsam verwendet. Die zusätzlichen DTR-Diagramme liegen unter `docs/dtr/`: ein Use-Case-Diagramm, zwei Aktivitätsdiagramme und ein Sequenzdiagramm. Sammeldatei: `docs/dtr/DTR-UML-DNS-Antragportal-DE.pdf`; Die Diagramme wurden gegen den aktuellen Quellcode abgeglichen; sie ersetzen keine Funktionsprüfung.
+`docs/DNS-Zustandsdiagramm-DE.pdf` beschreibt den unveränderten Lebenszyklus; seine Referenzen zeigen jetzt auf `js/config.js`, `js/model.js`, `js/storage.js` und `js/app.js`. Das Zustandsdiagramm wird gemeinsam verwendet. Die zusätzlichen DTR-Diagramme liegen unter `docs/dtr/`: ein Use-Case-Diagramm, zwei Aktivitätsdiagramme und ein Sequenzdiagramm. Sammeldatei: `docs/dtr/DTR-UML-DNS-Antragportal-DE.pdf`; Die Diagramme wurden gegen den aktuellen Quellcode abgeglichen; sie ersetzen keine Funktionsprüfung.
 
 | Punkt | Einordnung / Begründung |
 | --- | --- |
@@ -261,7 +261,7 @@ Keine
 
 «Ja» bedeutet: mit dem aktuellen Code bzw. dem genannten Nachweis belegt. «Nein» bedeutet: noch nicht vollständig überprüft oder ein vorgeschriebener Nachweis fehlt; es bedeutet nicht zwingend einen nachgewiesenen Programmfehler. Diese konservative Selbsteinschätzung ersetzt die Bewertung durch die Lehrperson nicht.
 
-Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Browseraudits und manuelle Nachweise von Madalina werden getrennt ausgewiesen. Am 8. Dezember 2026 wurden die gelieferten Bilder unverändert integriert, nicht sämtliche Tests neu ausgeführt. Originalzuordnung und Prüfsummen: `docs/nachweise/manuelle-tests-index.json`; Erläuterungen und Bilder: `docs/Testprotokoll-DNS-Antragportal-DE.pdf` (mit DOCX-Lesekopie).
+Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Browseraudits und manuelle Nachweise von Madalina werden getrennt ausgewiesen. Am 8. Dezember 2026 wurden die gelieferten Bilder unverändert integriert, nicht sämtliche Tests neu ausgeführt. Originalzuordnung und Prüfsummen: `docs/nachweise/manuelle-tests-index.json`; Erläuterungen und Bilder: `docs/Testprotokoll-DNS-Antragportal-DE.pdf` .
 
 | ID | Anforderung | Erfüllt | Nachweis / offene Arbeit |
 | --- | --- | --- | --- |
@@ -311,7 +311,7 @@ Die folgenden Ergebnisse dokumentieren gemeldete Tests und die zugehörigen Bild
 | U4.5 | Offline-DNS-Szenario bestanden | E15: Netz deaktiviert, google.com abgefragt, Meldung DNS-Dienst nicht erreichbar. Internetverbindung prüfen. Kein Nachweis sämtlicher Speicherfehler oder eines erneuten Online-Versuchs. |
 
 
-## 16. Repository-Inhalt und Zuordnung zum Raster
+## 15. Repository-Inhalt und Zuordnung zum Raster
 
-In das spätere Repository gehören die Anwendung mit `js/`, `dist/`, `boot.js`, `build.js`, `package.json`, `package-lock.json`, `.gitignore`, dieses README, aktuelle Tests und die relevanten Dokumente/Nachweise. `node_modules/`, temporäre Testprofile und `tests/results/` werden nicht aufgenommen. Die historische Sicherung im benachbarten Ordner `DNS-Antragportal-Archiv` gehört nicht zur aktiven Anwendung und nicht zur vorgesehenen Abgabe.
+In das Repository gehören die Anwendung mit `js/`, `dist/`, `boot.js`, `build.js`, `package.json`, `package-lock.json`, `.gitignore`, dieses README, aktuelle Tests und die relevanten Dokumente/Nachweise.  
 
