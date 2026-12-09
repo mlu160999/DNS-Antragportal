@@ -212,7 +212,7 @@ Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v3: f�
 
 | Punkt | Einordnung / Begründung |
 | --- | --- |
-| Mindestumfang der Stories | Fünf Must und drei Should erreichen den tabellierten Umfang einer Zweiergruppe. Für dieses Einzelprojekt enthält die Rastertabelle keine eigene Mindestzahl; Lehrerbestätigung bleibt offen. Gruppengrösse bezeichnet Studierende, nicht Demoidentitäten. |
+| Mindestumfang der Stories | Fünf Must und drei Should erreichen den tabellierten Umfang einer Zweiergruppe. Für dieses Einzelprojekt enthält die Rastertabelle keine eigene Mindestzahl; |
 | Should-/Could-Spezifikation | US-06 Filter/Sortierung, US-07 DNS Lookup und US-08 offene Anträge zählen sind Should. US-09 (PDF-Export) ist als optionale Could-Erweiterung spezifiziert, nicht umgesetzt und nicht Bestandteil des aktuellen Lieferumfangs. Keine ungeprüfte Behauptung einer erreichten Should-Quote; Abnahme je AK bleibt erforderlich. |
 | Früheres Helpdesk-Konzept | Die aktuelle Umsetzung ist ein DNS-Antragportal. Frühere Helpdesk-Canvas-Aussagen sind damit nicht automatisch aktualisiert oder erfüllt. Die DTR-Unterlagen müssen konsistent abgeglichen werden. |
 | Rollen | Zwei Rollen sind umgesetzt. Anna und Ben sind zwei Personen derselben Rolle, keine zusätzliche dritte Rolle. Die separate DTR-Rollenanforderung wird dadurch nicht automatisch erfüllt. |
