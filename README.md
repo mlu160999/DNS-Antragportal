@@ -188,7 +188,7 @@ Es handelt sich um ein Einzelprojekt, nicht um eine Gruppenaufteilung. Die folge
 | Rückmeldungen und Anforderungen | Madalina Luca: Fehler beim Speichern und Rollenwechsel gemeldet, Screenshots geliefert, Vereinfachung und Rasterkonformität verlangt. |
 | Technische Umsetzung und Überarbeitung | Wesentliche Teile von HTML, CSS, JavaScript, Build und Tests wurden durch den KI-Assistenten erzeugt oder überarbeitet. |
 | Testausführung und Dokumentationsentwürfe | Madalina: manuelle Browserprüfungen und Originalscreenshots zu Validator, Navigation, Prozess, Tastatur, Lighthouse, Bearbeitung/Löschung, Filtern, Validierung und Offline-DNS. KI-Assistent: getrennte frühere automatisierte Tests sowie Sichtprüfung, Zuordnung und Integration der gelieferten Nachweise; keine neuen Anwendungstests bei dieser Dokumentationsaktualisierung. |
-| Eigene Programmieranteile und persönliche Abnahme | Es wurden keine eigenen Änderungen am Quellcode vorgenommen. Der Schwerpunkt der eigenen Mitarbeit liegt auf der Einrichtung der Testumgebung, der funktionalen Überprüfung der Webanwendung sowie dem Verständnis des generierten Quellcodes. |
+| Eigene Programmieranteile und persönliche Abnahme | Madalina Luca: CSS-Sternenhintergrund aus einem externen Generator übernommen, die Farben an das Projekt angepasst und als .bg-stars in style.css integriert. In index.html die Klasse am body ergänzt und den Stylesheet-Verweis auf style.css?v=4 geändert. Darstellung manuell per Doppelklick und über http://127.0.0.1:8766/?v=3 geprüft. Der Generatorcode wird nicht als vollständig selbst verfasster CSS-Code ausgegeben. Weitere eigene Beiträge: Einrichtung der Testumgebung und funktionale Browserprüfungen. |
 
 
 ## 10. KI-Deklaration — A09
@@ -198,7 +198,7 @@ Verwendet wurde ein generativer KI-Assistent im Hermes Agent.
 | Bereich | KI eingesetzt? | Einsatz und Überprüfung |
 | --- | --- | --- |
 | HTML | Ja | Seiten- und Formularstruktur erzeugt/angepasst. Quelltext-, Label- und Strukturprüfungen; von Madalina gelieferter W3C-Nachweis für index.html mit boot.js?v=3 ohne Fehler: docs/nachweise/w3c-index-final.png. |
-| CSS | Ja | Gestaltung und responsive Regeln erstellt/angepasst. Browserprüfungen bei 375/768/1280 px und vorhandener Lighthouse-Bericht; Endnachweise siehe Abschnitt 14. |
+| CSS | Ja | Ursprüngliche Gestaltung und responsive Regeln KI-gestützt erstellt/angepasst. Den zusätzlichen Sternenhintergrund hat Madalina aus einem externen Generator übernommen, farblich angepasst und selbst integriert. Browserprüfungen bei 375/768/1280 px und vorhandener Lighthouse-Bericht; Endnachweise siehe Abschnitt 14. |
 | JavaScript | Ja | Fachlogik, Speicher, Darstellung, DNS, Rollen, Cachekorrektur und vereinfachte Module erstellt/überarbeitet. Unit-, Browser-, Syntax-, Funktionslängen- und Neustartprüfungen. |
 | Daten | Ja | Erfundenen Beispielsatz mit zehn Anträgen sowie Validierung/Migration erstellt. Tests auf eindeutige IDs, Konsistenz, Rechte und wiederholtes Laden. |
 | Backend | Nein – keines implementiert | Python wird nur als lokaler Dateiserver eingesetzt. Kein fachliches Backend und keine Datenbank. |
@@ -220,7 +220,7 @@ Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v3: f�
 | Anmeldung und Sicherheit | Bewusst lokale Simulation statt echter Anmeldung. Keine serverseitige Zugriffssicherung. |
 | DNS-Änderung | Es wird ein Antrag genehmigt, keine technische DNS-Änderung ausgeführt. Der Lookup ist eine unabhängige Leseoperation. |
 | ES-Module / Doppelklick | Architektur bleibt modular; nur die Doppelklick-Ausführung nutzt das erzeugte klassische Script. Der alternative Startweg ist ausdrücklich dokumentiert. |
-| Mockup | Ein nachträglich erstelltes Mockup liegt unter `docs/dtr/DNS-Antragportal-Mockup-DE.pdf`. Es dokumentiert den aktuellen Aufbau der Oberfläche und wurde nach der Implementierung erstellt. Ein ursprünglicher Entwurf vor der Implementierung ist in diesem Repository nicht dokumentiert. Die schematische Darstellung ist kein pixelgenauer Screenshot und kein Nachweis eines früheren Entwurfs. |
+| Mockup | Ein nachträglich erstelltes Mockup liegt unter `docs/dtr/DNS-Antragportal-Mockup-DE.pdf`. Es dokumentiert den aktuellen Aufbau der Oberfläche und wurde nach der Implementierung erstellt. Ein ursprünglicher Entwurf vor der Implementierung ist in diesem Repository nicht dokumentiert. Die schematische Darstellung ist kein pixelgenauer Screenshot und kein Nachweis eines früheren Entwurfs. Nach Erstellung des Mockups wurde der Seitenhintergrund durch ein CSS-Sternenmuster ersetzt. Diese rein visuelle Abweichung betrifft weder Formulare noch Rollen oder Prozesslogik. |
 
 Die beschriebenen Einschränkungen sind keine behaupteten Genehmigungen der Lehrperson. Die Stories, der genehmigte Projektumfang und die übrigen DTR-Diagramme sind vor Abgabe abzugleichen.
 
@@ -241,6 +241,7 @@ Ein DNS Lookup sendet den eingegebenen öffentlichen Namen und den Record-Typ an
 | Playwright für Python | Browserautomatisierung der Tests. Apache License 2.0; keine Einbindung in den Anwendungscode. Quelle Q2. |
 | Google Public DNS JSON API | Externer Lesedienst und API-Dokumentation, keine kopierte Codebibliothek. Anbieterbedingungen sind von der Lizenz der eigenen Anwendung zu unterscheiden. Quelle Q3. |
 | Python `http.server` | Standardbibliothekswerkzeug zum lokalen Start; kein eigener Produktivserver. Quelle Q4. |
+| CSS-Sternenhintergrund | Externer CSS-Generator, von Madalina angepasst und integriert. Keine Tailwind-Abhängigkeit. Name/URL des Generators und Lizenz bzw. Nutzungsbedingungen sind noch nachzutragen (A10). |
 | Bilder, Icons, Schriften | In der Weboberfläche keine externen Bild-/Iconpakete oder Webfonts. CSS nutzt die lokal verfügbare Systemschrift. Die Dokumentationsbilder sind Projektdiagramme und Nachweisaufnahmen. |
 | KI-generierter bzw. KI-überarbeiteter Code | Offenlegung in Abschnitt 10; keine Behauptung einer vollständig selbst geschriebenen Implementierung. |
 
@@ -258,6 +259,9 @@ Für den eigenen Projektcode wurde mit diesem README keine zusätzliche Open-Sou
 Keine
 
 ## 14. Nachweis Basisanforderungen — A17
+
+**Änderungsstand Sternenhintergrund:** Die vorhandenen Screenshots und der Lighthouse-Nachweis stammen aus dem Stand vor der CSS-Anpassung. Madalina bestätigt die Darstellung per Doppelklick und HTTP. Nach der Änderung wurden 24 JavaScript-Tests erfolgreich ausgeführt und die ausgelieferten HTTP-Dateien mit den lokalen Dateien verglichen. Eine neue W3C-/Lighthouse-Prüfung und neue Responsive-Aufnahmen werden damit nicht behauptet; die betroffenen Nachweise sind für den neuen Stand noch zu aktualisieren.
+
 
 «Ja» bedeutet: mit dem aktuellen Code bzw. dem genannten Nachweis belegt. «Nein» bedeutet: noch nicht vollständig überprüft oder ein vorgeschriebener Nachweis fehlt; es bedeutet nicht zwingend einen nachgewiesenen Programmfehler. Diese konservative Selbsteinschätzung ersetzt die Bewertung durch die Lehrperson nicht.
 
