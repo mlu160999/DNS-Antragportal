@@ -24,7 +24,6 @@ Die Anwendung unterstützt die Record-Typen A und CNAME. Ein separater öffentli
 | Browserprüfungen | Python und Playwright; optional über `uv` ausgeführt, mit installiertem Chrome/Edge. |
 | Nicht vorhanden | Eigenes Backend, echte Anmeldung, serverseitige Rechteprüfung, Mehrbenutzersynchronisation und Deployment. |
 
-Bei der Dokumentationsprüfung verwendet: Node.js 22.23.2, npm 10.9.8 und Python 3.11.16.
 
 ## 3. Start und Rollenwechsel — A02, A05
 
