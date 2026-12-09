@@ -174,7 +174,7 @@ uv run --with playwright python tests/rubric_audit.py --file
 
 Die Tests verwenden isolierte Browserprofile, nicht das persönliche Profil. `file_start_test.py` prüft Chrome und Edge einschliesslich vollständigem Neustart. `rubric_audit.py` startet für HTTP selbst einen lokalen Testserver; `--file` prüft die Doppelklick-Variante. Der Audit schreibt auch dann einen Ergebnisbericht, wenn einzelne Prüfungen «false» ergeben; daher immer die Einzelergebnisse und nicht nur den Prozess-Exitcode lesen.
 
-**Vorhandene Ergebnisse:** 24 JavaScript-Tests bestanden; die aktualisierten HTTP- und file-Audits enthalten jeweils 27 bestandene Prüfungen. Der separate Start-/Neustarttest enthält 18 bestandene Prüfungen. Der reproduzierte Altmodul-Fall wurde nach der Cachekorrektur mit erhaltener Testaufzeichnung und erfolgreicher neuer Speicherung geprüft. Dies bestätigt nicht automatisch alle Akzeptanzkriterien oder die persönliche Beherrschung des Codes.
+**Vorhandene Ergebnisse:** 24 JavaScript-Tests bestanden; die aktualisierten HTTP- und file-Audits enthalten jeweils 27 bestandene Prüfungen. Der separate Start-/Neustarttest enthält 18 bestandene Prüfungen. Der reproduzierte Altmodul-Fall wurde nach der Cachekorrektur mit erhaltener Testaufzeichnung und erfolgreicher neuer Speicherung geprüft. 
 
 
 ## 9. Aufgabenverteilung und Eigenleistung — A07, A16
