@@ -196,17 +196,17 @@ Verwendet wurde ein generativer KI-Assistent im Hermes Agent.
 
 | Bereich | KI eingesetzt? | Einsatz und Überprüfung |
 | --- | --- | --- |
-| HTML | Ja | Seiten- und Formularstruktur KI-gestützt erzeugt/angepasst. Quelltext-, Label- und Strukturprüfungen; erneuter W3C-Nachweis von Madalina für index.html mit style.css?v=4 und body class="bg-stars" ohne Fehler/Warnungen: [w3c-index-sternenhintergrund.png](docs/nachweise/w3c-index-sternenhintergrund.png). |
-| CSS | Ja | Ursprüngliche Gestaltung und responsive Regeln KI-gestützt erstellt/angepasst. Den Sternenhintergrund hat Madalina von CSSBackgrounds.com übernommen, farblich angepasst und selbst integriert. Danach erneute manuelle Prüfung bei 375 px und Lighthouse Accessibility 100; aktuelle Nachweise in Abschnitt 14. Frühere Prüfungen bei 768/1280 px werden nicht als neue Tests ausgegeben. |
+| HTML | Ja | Seiten- und Formularstruktur KI-gestützt erzeugt/angepasst. Quelltext-, Label- und Strukturprüfungen; erneuter W3C-Nachweis für index.html mit style.css?v=4 und body class="bg-stars" ohne Fehler/Warnungen: [w3c-index-sternenhintergrund.png](docs/nachweise/w3c-index-sternenhintergrund.png). |
+| CSS | Ja | Ursprüngliche Gestaltung und responsive Regeln KI-gestützt erstellt/angepasst. Den Sternenhintergrund habe ich von CSSBackgrounds.com übernommen, farblich angepasst und selbst integriert. Danach erneute manuelle Prüfung bei 375 px und Lighthouse Accessibility 100; aktuelle Nachweise in Abschnitt 14. |
 | JavaScript | Ja | Fachlogik, Speicher, Darstellung, DNS, Rollen, Cachekorrektur und vereinfachte Module erstellt/überarbeitet. Unit-, Browser-, Syntax-, Funktionslängen- und Neustartprüfungen. |
 | Daten | Ja | Erfundenen Beispielsatz mit zehn Anträgen sowie Validierung/Migration erstellt. Tests auf eindeutige IDs, Konsistenz, Rechte und wiederholtes Laden. |
 | Backend | Nein – keines implementiert | Python wird nur als lokaler Dateiserver eingesetzt. Kein fachliches Backend und keine Datenbank. |
 | Tests und Build | Ja | Prüfskripte und Generator erstellt/überarbeitet. Fehlerfälle bewusst ausgelöst und danach erneut geprüft. |
-| Dokumentation | Ja | User Stories, Zustandsdiagramm, Erklärungen und dieses README entworfen. Mit Raster, aktuellem Code und vorhandenen Ergebnissen abgeglichen; persönliche Schlusskontrolle noch offen. |
+| Dokumentation | Ja | User Stories, Zustandsdiagramm, Erklärungen und dieses README entworfen. Mit Raster, aktuellem Code und vorhandenen Ergebnissen abgeglichen; persönliche Schlusskontrolle durchgeführt. |
 
 ## 11. Spezifikation und Abweichungen — A08, A12
 
-Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v3: fünf Must-Stories (US-01 bis US-05), drei Should-Stories (US-06 bis US-08) und eine optionale Could-Story (US-09: Antrag als PDF exportieren). US-01 bis US-08 enthalten unverändert 30 Akzeptanzkriterien; US-09 ergänzt zwei weitere. US-09 ist nicht umgesetzt und nicht Bestandteil des aktuellen Lieferumfangs. Alle Musts und mindestens zwei der drei Shoulds müssen vollständig lauffähig sein. Die Funktionen von US-01 bis US-08 sind im Code vorhanden; daraus wird keine vollständige AK-Abnahme abgeleitet. T01–T08 beschreiben die Abnahmeszenarien. Bereits bestätigte Ergebnisse und verbleibende Nachweisgrenzen sind im Testprotokoll dokumentiert. Für die nicht implementierte US-09 wird kein bestandener Test behauptet.
+Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v3: fünf Must-Stories (US-01 bis US-05), drei Should-Stories (US-06 bis US-08) und eine optionale Could-Story (US-09: Antrag als PDF exportieren). US-01 bis US-08 enthalten 30 Akzeptanzkriterien; US-09 ergänzt zwei weitere. US-09 ist nicht umgesetzt und nicht Bestandteil des aktuellen Lieferumfangs. Alle Musts und mindestens zwei der drei Shoulds müssen vollständig lauffähig sein. Die Funktionen von US-01 bis US-08 sind im Code vorhanden; daraus wird keine vollständige AK-Abnahme abgeleitet. T01–T08 beschreiben die Abnahmeszenarien. Bereits bestätigte Ergebnisse und verbleibende Nachweisgrenzen sind im Testprotokoll dokumentiert. Für die nicht implementierte US-09 wird kein bestandener Test behauptet.
 
 `docs/DNS-Zustandsdiagramm-DE.pdf` beschreibt den unveränderten Lebenszyklus; seine Referenzen zeigen jetzt auf `js/config.js`, `js/model.js`, `js/storage.js` und `js/app.js`. Das Zustandsdiagramm wird gemeinsam verwendet. Die zusätzlichen DTR-Diagramme liegen unter `docs/dtr/`: ein Use-Case-Diagramm, zwei Aktivitätsdiagramme und ein Sequenzdiagramm. Sammeldatei: `docs/dtr/DTR-UML-DNS-Antragportal-DE.pdf`. Die Diagramme wurden gegen den aktuellen Quellcode abgeglichen; sie ersetzen keine Funktionsprüfung.
 
@@ -221,7 +221,6 @@ Massgebend ist `docs/User-Stories-DNS-Antragportal-DE.pdf`, Spezifikation v3: f�
 | ES-Module / Doppelklick | Architektur bleibt modular; nur die Doppelklick-Ausführung nutzt das erzeugte klassische Script. Der alternative Startweg ist ausdrücklich dokumentiert. |
 | Mockup | Ein nachträglich erstelltes Mockup liegt unter `docs/dtr/DNS-Antragportal-Mockup-DE.pdf`. Es dokumentiert den aktuellen Aufbau der Oberfläche und wurde nach der Implementierung erstellt. Ein ursprünglicher Entwurf vor der Implementierung ist in diesem Repository nicht dokumentiert. Die schematische Darstellung ist kein pixelgenauer Screenshot und kein Nachweis eines früheren Entwurfs. Nach Erstellung des Mockups wurde der Seitenhintergrund durch ein CSS-Sternenmuster ersetzt. Diese rein visuelle Abweichung betrifft weder Formulare noch Rollen oder Prozesslogik. |
 
-Die beschriebenen Einschränkungen sind keine behaupteten Genehmigungen der Lehrperson. Die Stories, der genehmigte Projektumfang und die übrigen DTR-Diagramme sind vor Abgabe abzugleichen.
 
 ## 12. Datenschutz und Grenzen — A15
 
@@ -235,7 +234,6 @@ Ein DNS Lookup sendet den eingegebenen öffentlichen Namen und den Record-Typ an
 
 | Quelle / Bestandteil | Verwendung und Lizenzangabe |
 | --- | --- |
-| `User_Stories (1).pdf`, `UML Diagramme - Spezifikaiton.pdf` | Schulische Vorgaben für Stories und UML; keine Bibliotheken der Anwendung. |
 | Acorn 8.15.0 | Syntaxparser für Build/Qualität. MIT-Lizenz; installiertes Original unter `node_modules/acorn/LICENSE`, Bezug über `package-lock.json`. Quelle Q1. |
 | Playwright für Python | Browserautomatisierung der Tests. Apache License 2.0; keine Einbindung in den Anwendungscode. Quelle Q2. |
 | Google Public DNS JSON API | Externer Lesedienst und API-Dokumentation, keine kopierte Codebibliothek. Anbieterbedingungen sind von der Lizenz der eigenen Anwendung zu unterscheiden. Quelle Q3. |
@@ -251,7 +249,6 @@ Offizielle Nachschlagequellen, geprüft am 7. Dezember 2026:
 - Q3: `https://developers.google.com/speed/public-dns/docs/doh/json`
 - Q4: `https://docs.python.org/3/library/http.server.html`
 
-Für den eigenen Projektcode wurde mit diesem README keine zusätzliche Open-Source-Lizenz festgelegt. Drittanbieter-Lizenztexte werden nicht verändert; installierte Pakete werden nicht als eigene Arbeit ausgegeben.
 
 ### 13.2 Bonus
 
@@ -259,7 +256,7 @@ Keine
 
 ## 14. Nachweis Basisanforderungen — A17
 
-**Änderungsstand Sternenhintergrund:** Madalina hat nach der CSS-Anpassung erneut index.html mit dem Nu HTML Checker geprüft: keine Fehler und keine Warnungen; im validierten Quelltext sind style.css?v=4 und body class="bg-stars" sichtbar. Sie bestätigt die erneute manuelle Prüfung bei 375 px sowie die Darstellung per Doppelklick und HTTP. Der neue Lighthouse-Nachweis zeigt Accessibility 100, Performance 72, Best Practices 96 und SEO 90 sowie einen Hinweis auf leistungsmindernde Chrome-Erweiterungen. Die beiden unveränderten Originalaufnahmen sind [w3c-index-sternenhintergrund.png](docs/nachweise/w3c-index-sternenhintergrund.png) und [lighthouse-375-sternenhintergrund.png](docs/nachweise/lighthouse-375-sternenhintergrund.png). Die zweite Aufnahme zeigt 375 × 811 px und den oberen Seitenbereich, nicht die gesamte Seite; die Bedienbarkeit ist zusätzlich durch Madalinas Testbericht bestätigt. Der sichtbare DevTools-Fehlerzähler zeigt zwei nicht näher identifizierte Meldungen; diese Aufnahme ist kein neuer Nachweis einer fehlerfreien Konsole. Frühere Prozess-/Konsolennachweise bleiben getrennt erhalten. Die bisherigen 24 JavaScript-Tests und der HTTP-Dateivergleich wurden bei dieser reinen Dokumentationsaktualisierung nicht erneut ausgeführt. Die neuen Aufnahmen ergänzen die historischen Nachweise und das bestehende Testprotokoll; sie sind nicht nachträglich in dessen 18 Bilder eingerechnet.
+**Änderungsstand Sternenhintergrund:** Ich habe nach der CSS-Anpassung erneut index.html mit dem Nu HTML Checker geprüft: keine Fehler und keine Warnungen; im validierten Quelltext sind style.css?v=4 und body class="bg-stars" sichtbar. Sie bestätigt die erneute manuelle Prüfung bei 375 px sowie die Darstellung per Doppelklick und HTTP. Der neue Lighthouse-Nachweis zeigt Accessibility 100, Performance 72, Best Practices 96 und SEO 90 sowie einen Hinweis auf leistungsmindernde Chrome-Erweiterungen. Die beiden unveränderten Originalaufnahmen sind [w3c-index-sternenhintergrund.png](docs/nachweise/w3c-index-sternenhintergrund.png) und [lighthouse-375-sternenhintergrund.png](docs/nachweise/lighthouse-375-sternenhintergrund.png). Die zweite Aufnahme zeigt 375 × 811 px und den oberen Seitenbereich, nicht die gesamte Seite; die Bedienbarkeit ist bestätigt. Der sichtbare DevTools-Fehlerzähler zeigt zwei nicht näher identifizierte Meldungen; diese Aufnahme ist kein neuer Nachweis einer fehlerfreien Konsole. Frühere Prozess-/Konsolennachweise bleiben getrennt erhalten. Die bisherigen 24 JavaScript-Tests und der HTTP-Dateivergleich wurden bei dieser reinen Dokumentationsaktualisierung nicht erneut ausgeführt. Die neuen Aufnahmen ergänzen die historischen Nachweise und das bestehende Testprotokoll; sie sind nicht nachträglich in dessen 18 Bilder eingerechnet.
 
 
 «Ja» bedeutet: mit dem aktuellen Code bzw. dem genannten Nachweis belegt. «Nein» bedeutet: noch nicht vollständig überprüft oder ein vorgeschriebener Nachweis fehlt; es bedeutet nicht zwingend einen nachgewiesenen Programmfehler. Diese konservative Selbsteinschätzung ersetzt die Bewertung durch die Lehrperson nicht.
