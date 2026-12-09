@@ -196,8 +196,8 @@ Verwendet wurde ein generativer KI-Assistent im Hermes Agent.
 
 | Bereich | KI eingesetzt? | Einsatz und Überprüfung |
 | --- | --- | --- |
-| HTML | Ja | Seiten- und Formularstruktur erzeugt/angepasst. Quelltext-, Label- und Strukturprüfungen; von Madalina gelieferter W3C-Nachweis für index.html mit boot.js?v=3 ohne Fehler: docs/nachweise/w3c-index-final.png. |
-| CSS | Ja | Ursprüngliche Gestaltung und responsive Regeln KI-gestützt erstellt/angepasst. Den zusätzlichen Sternenhintergrund hat Madalina aus einem externen Generator übernommen, farblich angepasst und selbst integriert. Browserprüfungen bei 375/768/1280 px und vorhandener Lighthouse-Bericht; Endnachweise siehe Abschnitt 14. |
+| HTML | Ja | Seiten- und Formularstruktur KI-gestützt erzeugt/angepasst. Quelltext-, Label- und Strukturprüfungen; erneuter W3C-Nachweis von Madalina für index.html mit style.css?v=4 und body class="bg-stars" ohne Fehler/Warnungen: [w3c-index-sternenhintergrund.png](docs/nachweise/w3c-index-sternenhintergrund.png). |
+| CSS | Ja | Ursprüngliche Gestaltung und responsive Regeln KI-gestützt erstellt/angepasst. Den Sternenhintergrund hat Madalina von CSSBackgrounds.com übernommen, farblich angepasst und selbst integriert. Danach erneute manuelle Prüfung bei 375 px und Lighthouse Accessibility 100; aktuelle Nachweise in Abschnitt 14. Frühere Prüfungen bei 768/1280 px werden nicht als neue Tests ausgegeben. |
 | JavaScript | Ja | Fachlogik, Speicher, Darstellung, DNS, Rollen, Cachekorrektur und vereinfachte Module erstellt/überarbeitet. Unit-, Browser-, Syntax-, Funktionslängen- und Neustartprüfungen. |
 | Daten | Ja | Erfundenen Beispielsatz mit zehn Anträgen sowie Validierung/Migration erstellt. Tests auf eindeutige IDs, Konsistenz, Rechte und wiederholtes Laden. |
 | Backend | Nein – keines implementiert | Python wird nur als lokaler Dateiserver eingesetzt. Kein fachliches Backend und keine Datenbank. |
@@ -240,7 +240,7 @@ Ein DNS Lookup sendet den eingegebenen öffentlichen Namen und den Record-Typ an
 | Playwright für Python | Browserautomatisierung der Tests. Apache License 2.0; keine Einbindung in den Anwendungscode. Quelle Q2. |
 | Google Public DNS JSON API | Externer Lesedienst und API-Dokumentation, keine kopierte Codebibliothek. Anbieterbedingungen sind von der Lizenz der eigenen Anwendung zu unterscheiden. Quelle Q3. |
 | Python `http.server` | Standardbibliothekswerkzeug zum lokalen Start; kein eigener Produktivserver. Quelle Q4. |
-| CSS-Sternenhintergrund | Externer CSS-Generator, von Madalina angepasst und integriert. Keine Tailwind-Abhängigkeit. Name/URL des Generators und Lizenz bzw. Nutzungsbedingungen sind noch nachzutragen (A10). |
+| CSS-Sternenhintergrund | CSSBackgrounds.com / Visiwig LLC, Muster «Stars»: https://cssbackgrounds.com/patterns/stars/. CSS-Variante von Madalina übernommen, farblich angepasst und integriert; keine Tailwind-Abhängigkeit. Nutzungshinweis im Seitenfuss: «Free for personal and commercial use. No attribution required.» Keine benannte MIT-Lizenz behauptet; Quellenangabe erfolgt zur Transparenz. |
 | Bilder, Icons, Schriften | In der Weboberfläche keine externen Bild-/Iconpakete oder Webfonts. CSS nutzt die lokal verfügbare Systemschrift. Die Dokumentationsbilder sind Projektdiagramme und Nachweisaufnahmen. |
 | KI-generierter bzw. KI-überarbeiteter Code | Offenlegung in Abschnitt 10; keine Behauptung einer vollständig selbst geschriebenen Implementierung. |
 
@@ -259,7 +259,7 @@ Keine
 
 ## 14. Nachweis Basisanforderungen — A17
 
-**Änderungsstand Sternenhintergrund:** Die vorhandenen Screenshots und der Lighthouse-Nachweis stammen aus dem Stand vor der CSS-Anpassung. Madalina bestätigt die Darstellung per Doppelklick und HTTP. Nach der Änderung wurden 24 JavaScript-Tests erfolgreich ausgeführt und die ausgelieferten HTTP-Dateien mit den lokalen Dateien verglichen. Eine neue W3C-/Lighthouse-Prüfung und neue Responsive-Aufnahmen werden damit nicht behauptet; die betroffenen Nachweise sind für den neuen Stand noch zu aktualisieren.
+**Änderungsstand Sternenhintergrund:** Madalina hat nach der CSS-Anpassung erneut index.html mit dem Nu HTML Checker geprüft: keine Fehler und keine Warnungen; im validierten Quelltext sind style.css?v=4 und body class="bg-stars" sichtbar. Sie bestätigt die erneute manuelle Prüfung bei 375 px sowie die Darstellung per Doppelklick und HTTP. Der neue Lighthouse-Nachweis zeigt Accessibility 100, Performance 72, Best Practices 96 und SEO 90 sowie einen Hinweis auf leistungsmindernde Chrome-Erweiterungen. Die beiden unveränderten Originalaufnahmen sind [w3c-index-sternenhintergrund.png](docs/nachweise/w3c-index-sternenhintergrund.png) und [lighthouse-375-sternenhintergrund.png](docs/nachweise/lighthouse-375-sternenhintergrund.png). Die zweite Aufnahme zeigt 375 × 811 px und den oberen Seitenbereich, nicht die gesamte Seite; die Bedienbarkeit ist zusätzlich durch Madalinas Testbericht bestätigt. Der sichtbare DevTools-Fehlerzähler zeigt zwei nicht näher identifizierte Meldungen; diese Aufnahme ist kein neuer Nachweis einer fehlerfreien Konsole. Frühere Prozess-/Konsolennachweise bleiben getrennt erhalten. Die bisherigen 24 JavaScript-Tests und der HTTP-Dateivergleich wurden bei dieser reinen Dokumentationsaktualisierung nicht erneut ausgeführt. Die neuen Aufnahmen ergänzen die historischen Nachweise und das bestehende Testprotokoll; sie sind nicht nachträglich in dessen 18 Bilder eingerechnet.
 
 
 «Ja» bedeutet: mit dem aktuellen Code bzw. dem genannten Nachweis belegt. «Nein» bedeutet: noch nicht vollständig überprüft oder ein vorgeschriebener Nachweis fehlt; es bedeutet nicht zwingend einen nachgewiesenen Programmfehler. Diese konservative Selbsteinschätzung ersetzt die Bewertung durch die Lehrperson nicht.
@@ -268,7 +268,7 @@ Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Brows
 
 | ID | Anforderung | Erfüllt | Nachweis / offene Arbeit |
 | --- | --- | --- | --- |
-| G1.1 | W3C-Validator: 0 Fehler | Ja | E01: `docs/nachweise/w3c-index-final.png` zeigt index.html ohne Fehler/Warnungen; boot.js?v=3 ist im validierten Quelltext sichtbar. |
+| G1.1 | W3C-Validator: 0 Fehler | Ja | Neuer manueller Nachweis nach der Hintergrundänderung: [w3c-index-sternenhintergrund.png](docs/nachweise/w3c-index-sternenhintergrund.png), index.html ohne Fehler/Warnungen; style.css?v=4 und body class="bg-stars" sichtbar. Historischer Nachweis E01 bleibt erhalten. |
 | G1.2 | Genau ein main/h1, richtige Überschriftenfolge | Ja | `index.html`: ein main, ein h1, h2 für Abschnitte; `js/view.js`: h3 für Karten. Audit «One main and h1». |
 | G1.3 | Mindestens vier semantische Elementarten | Ja | `index.html` und `js/view.js`: header, nav, main, section, form, article und footer. |
 | G1.4 | Verknüpfte Labels und passende Felder | Ja | `index.html`; dynamische Entscheidungsfelder in `appendDecision()` in `js/view.js`. Audit prüft die statischen Labels. |
@@ -279,16 +279,16 @@ Die Tabelle enthält alle Prüfpunkte G1.1–G5.5. Frühere automatisierte Brows
 | G2.4 | Kein !important | Ja | `style.css`; statischer Audit `important: false`. |
 | G2.5 | Konsistente Komponenten | Ja | Gemeinsame Regeln für .card, .entry, button, input/select/textarea; mobile und Desktop-Aufnahmen im Nachweisordner. |
 | G3.1 | Viewport-Meta-Tag | Ja | `index.html`: width=device-width, initial-scale=1. |
-| G3.2 | Kein horizontaler Seitenscroll bei 375 px | Ja | `docs/nachweise/index-375.png` und Audit «No page overflow 375». |
+| G3.2 | Kein horizontaler Seitenscroll bei 375 px | Ja | Erneute manuelle 375-px-Prüfung von Madalina als erfolgreich bestätigt. Aktuelle Teilansicht: [lighthouse-375-sternenhintergrund.png](docs/nachweise/lighthouse-375-sternenhintergrund.png) (375 × 811 px). Ergänzend historisch: docs/nachweise/index-375.png und Audit «No page overflow 375». |
 | G3.3 | Sinnvoller Layoutwechsel durch Media Query | Ja | `style.css`: Hauptlayout ab 800 px zweispaltig, Filter ab 1000 px dreispaltig. |
-| G3.4 | Navigation bei 375 px vollständig bedienbar | Ja | E02: `docs/nachweise/navigation-375-madalina.png`; Ich bestätige alle drei Navigationslinks bei 375 px erfolgreich benutzt zu haben. Aufnahme plus manueller Testbericht. |
-| G3.5 | Listen auf Mobilgeräten lesbar | Ja | `docs/nachweise/index-375.png`; Karten statt breiter Tabelle, overflow-wrap für Antragsinhalte. |
+| G3.4 | Navigation bei 375 px vollständig bedienbar | Ja | Madalina bestätigt die erneute erfolgreiche Prüfung bei 375 px nach der CSS-Anpassung. Aktuelle Aufnahme: [lighthouse-375-sternenhintergrund.png](docs/nachweise/lighthouse-375-sternenhintergrund.png); drei Navigationslinks sichtbar. Frühere ausdrückliche Bedienprüfung und E02: docs/nachweise/navigation-375-madalina.png bleiben erhalten. |
+| G3.5 | Listen auf Mobilgeräten lesbar | Ja | Erneute manuelle 375-px-Prüfung von Madalina bestätigt; die neue Aufnahme zeigt nur den oberen Seitenbereich, nicht die Antragsliste. Ergänzend bisheriger Nachweis docs/nachweise/index-375.png; Karten statt breiter Tabelle, overflow-wrap für Antragsinhalte. |
 | G4.1 | Konsole ohne eigene Fehler nach komplettem Prozess | Ja | E03: `docs/nachweise/console-prozessdurchlauf.png` zeigt test537.example.com bis Genehmigt mit vier Verlaufseinträgen, Keep log und ohne sichtbare Konsolenfehler.|
 | G4.2 | const/let, keine Inline-Handler | Ja | `docs/nachweise/g4-quality.json`: 0 verbotene Deklarationen, 0 Inline-Handler; Audit prüft auch den geladenen DOM. Bundle eingeschlossen. |
 | G4.3 | Nur === und !== | Ja | Syntaxprüfung der eigenen aktiven JS-Dateien: keine losen Vergleichsoperatoren; ergänzender Nachweis `docs/nachweise/readme-static-check.json`. |
 | G4.4 | Keine Funktion über 40 Zeilen | Ja | `docs/nachweise/g4-quality.json`: Maximum 32 physische Zeilen; benannte, anonyme und Arrow-Funktionen einschliesslich Bundle geprüft. |
 | G4.5 | Benutzereingaben sicher darstellen | Ja | `js/view.js` verwendet textContent/createElement; statischer Audit findet keine innerHTML-Verwendung im Anwendungscode. |
-| G5.1 | Lighthouse Accessibility mindestens 80 | Ja | E04: `docs/nachweise/lighthouse-accessibility.png` zeigt die lokale Startseite mit Accessibility 100/100. Aufnahme in Incognito; kein Persistenz- oder Konsolenfehlernachweis und kein neuer Lauf bei der Integration. |
+| G5.1 | Lighthouse Accessibility mindestens 80 | Ja | Neuer manueller Lighthouse-Lauf nach der Hintergrundänderung: [lighthouse-375-sternenhintergrund.png](docs/nachweise/lighthouse-375-sternenhintergrund.png) mit Accessibility 100/100; Performance 72, Best Practices 96, SEO 90. Hinweis auf Chrome-Erweiterungen betrifft Performance. Kein neuer Konsolen- oder Persistenznachweis; historischer Nachweis E04 bleibt erhalten. |
 | G5.2 | Kernprozess vollständig nur mit Tastatur | Ja | Manueller Test bestätigt: Angaben per Tastatur erfassen und speichern, Einreichen, Wechsel zu Sam, Prüfung starten und abschliessende Entscheidung ohne Maus erfolgreich durchgeführt. |
 | G5.3 | Sichtbarer Fokus | Ja | `style.css`: :focus-visible und #meldung:focus; Audit «Decision focus visible». Keine ersatzlose Entfernung der Outline. |
 | G5.4 | Alternativen für informative Bilder/Icons | Ja | Keine informativen Bilder oder unbeschrifteten Iconbuttons in der aktuellen Weboberfläche. |
